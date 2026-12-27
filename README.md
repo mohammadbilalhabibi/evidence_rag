@@ -441,7 +441,8 @@ The tests need no models and no documents: `pip install -r requirements-dev.txt`
 - **The language of a question is guessed from small words and umlauts.** A few German key words alone may be taken for English, so write a whole sentence.
 - **The questions without an answer are made, not real.** I hid pages. A person who asks about something that was never in the
   manuals may ask differently.
-- **The program ran only on Windows so far,** on one laptop. The Linux commands above are not tested.
+- **The program with its models ran only on Windows so far,** on one laptop. On Linux only the automatic tests ran (Ubuntu 24.04, see the
+  badge at the top). The Linux commands above are not tested.
 - **The models may know the documents.** All of them are public, and so are the open models. I can not check if they saw them before.
 
 ## What I would do next
