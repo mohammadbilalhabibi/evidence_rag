@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Please check these results</title>
+<style>
+  body { margin: 0; font: 16px/1.5 "Segoe UI", system-ui, sans-serif; background: #f3f1ec; color: #1f2a33; }
+  header { position: sticky; top: 0; background: #23303b; color: #fff; padding: 10px 24px; display: flex; gap: 20px; align-items: center; flex-wrap: wrap; z-index: 2; }
+  header b { font-size: 17px; } header progress { flex: 1; min-width: 160px; height: 10px; }
+  main { max-width: 1240px; margin: 0 auto; padding: 20px 24px 60px; display: grid; grid-template-columns: 5fr 7fr; gap: 24px; align-items: start; }
+  .card { background: #fff; border: 1px solid #dcd8cf; border-radius: 12px; padding: 18px 20px; position: sticky; top: 66px; }
+  h2 { margin: 0 0 4px; font-size: 14px; color: #5d6a74; font-weight: 600; } .q { font-size: 19px; font-weight: 600; margin: 0 0 14px; }
+  .a { font-size: 17px; background: #faf5e9; border-radius: 8px; padding: 10px 12px; margin: 0 0 16px; }
+  fieldset { border: 0; padding: 0; margin: 0 0 14px; } legend { font-weight: 600; margin-bottom: 6px; padding: 0; }
+  button { font: inherit; border: 1px solid #c9c4b8; background: #fff; border-radius: 8px; padding: 7px 14px; margin: 0 6px 6px 0; cursor: pointer; }
+  button[aria-pressed=true] { background: #23303b; color: #fff; border-color: #23303b; } button kbd { opacity: .55; font: 12px monospace; margin-left: 6px; }
+  .nav { display: flex; justify-content: space-between; border-top: 1px solid #e6e2d9; padding-top: 12px; margin-top: 4px; }
+  img { width: 100%; border: 1px solid #dcd8cf; background: #fff; display: block; } figure { margin: 0 0 16px; } figcaption { font-size: 13px; color: #5d6a74; margin-top: 4px; }
+  .small { font-size: 13.5px; color: #5d6a74; } #save { background: #e8a21c; border-color: #e8a21c; color: #2b1c00; font-weight: 600; margin: 0; }
+  details { font-size: 14px; white-space: pre-line; margin: 0 0 12px; }
+  @media (max-width: 860px) { main { grid-template-columns: 1fr; } .card { position: static; } }
+</style>
+</head>
+<body>
+<header><b id="part"></b><progress id="bar" max="1" value="0"></progress><span id="count"></span><button id="save">Save my answers</button></header>
+<main><div class="card" id="card"></div><div id="pictures"></div></main>
+<script>
+"use strict";
+const DATA = /*DATA*/null;
+const items = [...DATA.answers.map((x) => ({ ...x, part: 1 })), ...DATA.pages.map((x) => ({ ...x, part: 2 }))];
+const asks = {
+  1: [["supported", "Is everything in the answer written in the marked places?", [["yes", "Yes"], ["no", "No"], ["unsure", "Cannot tell"]]],
+      ["answers", "Does it answer the question?", [["yes", "Yes"], ["partly", "Partly"], ["no", "No"]]]],
+  2: [["contains", "Does this page contain the answer to the question?", [["yes", "Yes"], ["partly", "Partly"], ["no", "No"]]]] };
+let said = {}, at = 0;
+const store = `review-${DATA.build}`;
+try { said = JSON.parse(localStorage.getItem(store) || "{}"); } catch { said = {}; }
+const done = (x) => asks[x.part].every(([k]) => said[x.id] && said[x.id][k]);
+at = Math.max(0, items.findIndex((x) => !done(x)));
+const el = (tag, props, ...children) => { const n = Object.assign(document.createElement(tag), props); n.append(...children); return n; };
+
+function draw() {
+  const x = items[at], open = asks[x.part].find(([k]) => !(said[x.id] && said[x.id][k]));
+  document.getElementById("part").textContent = x.part === 1 ? "Part 1: answers" : "Part 2: best remaining pages";
+  const ready = items.filter(done).length;
+  document.getElementById("bar").value = ready / items.length;
+  document.getElementById("count").textContent = `${ready} of ${items.length} done`;
+  const card = el("div", {});
+  card.append(el("h2", { textContent: `Question ${at + 1}` }), el("p", { className: "q", textContent: x.question }),
+    el("h2", { textContent: x.part === 1 ? "Answer of the system (numbers = marked places)" : "Reference answer of the data set" }),
+    el("p", { className: "a", textContent: x.answer }));
+  if (x.pieces) card.append(el("details", {}, el("summary", { textContent: "Text of the marked places" }), x.pieces.map((p, i) => `[${i + 1}] ${p}`).join("\n\n")));
+  for (const [key, text, choices] of asks[x.part]) {
+    const set = el("fieldset", {}, el("legend", { textContent: text }));
+    choices.forEach(([value, label], i) => {
+      const b = el("button", { type: "button", textContent: label, onclick: () => say(key, value) });
+      b.setAttribute("aria-pressed", said[x.id] && said[x.id][key] === value ? "true" : "false");
+      if (open && open[0] === key) b.append(el("kbd", { textContent: i + 1 }));
+      set.append(b);
+    });
+    card.append(set);
+  }
+  card.append(el("div", { className: "nav" }, el("button", { textContent: "← Back", onclick: () => go(-1) }), el("button", { textContent: "Next →", onclick: () => go(1) })),
+    el("p", { className: "small", textContent: "Keys 1, 2, 3 answer the open question. Your answers stay in this browser until you save them as a file." }));
+  document.getElementById("card").replaceChildren(card);
+  document.getElementById("pictures").replaceChildren(...x.pictures.map((p) => el("figure", {}, el("img", { src: `pictures/${p.file}`, alt: p.title }), el("figcaption", { textContent: p.title }))));
+  scrollTo(0, 0);
+}
+function say(key, value) {
+  const x = items[at];
+  said[x.id] = { ...(said[x.id] || {}), [key]: value };
+  try { localStorage.setItem(store, JSON.stringify(said)); } catch { /* a private window keeps nothing */ }
+  if (done(x) && at < items.length - 1) at += 1;
+  draw();
+}
+function go(step) { at = Math.min(items.length - 1, Math.max(0, at + step)); draw(); }
+addEventListener("keydown", (e) => {
+  const x = items[at], open = asks[x.part].find(([k]) => !(said[x.id] && said[x.id][k]));
+  if (e.key === "ArrowLeft") go(-1); else if (e.key === "ArrowRight") go(1);
+  else if (open && ["1", "2", "3"].includes(e.key)) say(open[0], open[2][Number(e.key) - 1][0]);
+});
+document.getElementById("save").onclick = () => {
+  const link = el("a", { href: URL.createObjectURL(new Blob([JSON.stringify({ build: DATA.build, ...said }, null, 1)], { type: "application/json" })), download: "review.json" });
+  link.click();
+};
+draw();
+</script>
+</body>
+</html>
