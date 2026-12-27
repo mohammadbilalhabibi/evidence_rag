@@ -1,0 +1,367 @@
+{
+ "data": "industrial",
+ "made": "2026-12-27T02:49",
+ "pages": 1613,
+ "questions": 282,
+ "labelled pages without a human box, left out": 1,
+ "pages without any unit, counted as 0": 0,
+ "questions with pages in two parts of the cross-validation": 0,
+ "two people": {
+  "pages": 570,
+  "questions": 130,
+  "f1": [
+   0.6483,
+   0.6065,
+   0.6854
+  ],
+  "iou": [
+   0.5426,
+   0.4986,
+   0.5822
+  ],
+  "share of pairs with F1 of at least 0.35": 0.7614
+ },
+ "methods": {
+  "whole page": {
+   "f1": [
+    0.3006,
+    0.279,
+    0.3222
+   ],
+   "f1 per labelled page": 0.3826,
+   "iou": [
+    0.2031,
+    0.1848,
+    0.2211
+   ],
+   "f1 by kind": {
+    "text only": [
+     0.2653,
+     0.2447,
+     0.2861
+    ],
+    "table": [
+     0.4277,
+     0.374,
+     0.4822
+    ],
+    "chart": [
+     0.7511,
+     0.6514,
+     0.8508
+    ],
+    "picture": [
+     0.5642,
+     0.5098,
+     0.6198
+    ]
+   },
+   "f1 on pages marked by two people": [
+    0.2926,
+    0.2629,
+    0.3242
+   ]
+  },
+  "all text and figures": {
+   "f1": [
+    0.4056,
+    0.3809,
+    0.4296
+   ],
+   "f1 per labelled page": 0.4883,
+   "iou": [
+    0.2925,
+    0.2704,
+    0.3142
+   ],
+   "f1 by kind": {
+    "text only": [
+     0.3734,
+     0.3496,
+     0.3963
+    ],
+    "table": [
+     0.5439,
+     0.4796,
+     0.6049
+    ],
+    "chart": [
+     0.857,
+     0.8158,
+     0.8982
+    ],
+    "picture": [
+     0.6419,
+     0.5822,
+     0.7022
+    ]
+   },
+   "f1 on pages marked by two people": [
+    0.4024,
+    0.3686,
+    0.4387
+   ]
+  },
+  "best unit by BM25": {
+   "f1": [
+    0.3414,
+    0.3092,
+    0.3731
+   ],
+   "f1 per labelled page": 0.3021,
+   "iou": [
+    0.2719,
+    0.2421,
+    0.3017
+   ],
+   "f1 by kind": {
+    "text only": [
+     0.3547,
+     0.3197,
+     0.3894
+    ],
+    "table": [
+     0.2494,
+     0.2048,
+     0.2954
+    ],
+    "chart": [
+     0.8655,
+     0.824,
+     0.9069
+    ],
+    "picture": [
+     0.247,
+     0.1811,
+     0.3227
+    ]
+   },
+   "f1 on pages marked by two people": [
+    0.3,
+    0.2528,
+    0.3471
+   ]
+  },
+  "best unit by ColBERT": {
+   "f1": [
+    0.4031,
+    0.3738,
+    0.4329
+   ],
+   "f1 per labelled page": 0.3417,
+   "iou": [
+    0.3233,
+    0.2948,
+    0.353
+   ],
+   "f1 by kind": {
+    "text only": [
+     0.4483,
+     0.4159,
+     0.4802
+    ],
+    "table": [
+     0.2743,
+     0.2313,
+     0.3224
+    ],
+    "chart": [
+     0.8655,
+     0.824,
+     0.9069
+    ],
+    "picture": [
+     0.2137,
+     0.1608,
+     0.2711
+    ]
+   },
+   "f1 on pages marked by two people": [
+    0.3673,
+    0.3219,
+    0.4147
+   ]
+  },
+  "scorer without the question": {
+   "f1": [
+    0.3891,
+    0.3632,
+    0.4149
+   ],
+   "f1 per labelled page": 0.4733,
+   "iou": [
+    0.2837,
+    0.2609,
+    0.3066
+   ],
+   "f1 by kind": {
+    "text only": [
+     0.3576,
+     0.3312,
+     0.3827
+    ],
+    "table": [
+     0.5107,
+     0.4493,
+     0.5714
+    ],
+    "chart": [
+     0.8642,
+     0.8232,
+     0.9052
+    ],
+    "picture": [
+     0.652,
+     0.592,
+     0.7115
+    ]
+   },
+   "f1 on pages marked by two people": [
+    0.3797,
+    0.3447,
+    0.4166
+   ]
+  },
+  "trained scorer": {
+   "f1": [
+    0.5078,
+    0.4839,
+    0.5324
+   ],
+   "f1 per labelled page": 0.521,
+   "iou": [
+    0.391,
+    0.3678,
+    0.4159
+   ],
+   "f1 by kind": {
+    "text only": [
+     0.4989,
+     0.4732,
+     0.5229
+    ],
+    "table": [
+     0.54,
+     0.4848,
+     0.5956
+    ],
+    "chart": [
+     0.8642,
+     0.8232,
+     0.9052
+    ],
+    "picture": [
+     0.6498,
+     0.5825,
+     0.7194
+    ]
+   },
+   "f1 on pages marked by two people": [
+    0.488,
+    0.45,
+    0.5238
+   ]
+  }
+ },
+ "gain from the question": [
+  0.1186,
+  0.0961,
+  0.1429
+ ],
+ "evidence kept": {
+  "reading order": {
+   "10% of the page": [
+    0.1905,
+    0.1727,
+    0.21
+   ],
+   "20% of the page": [
+    0.3743,
+    0.35,
+    0.3969
+   ],
+   "30% of the page": [
+    0.5122,
+    0.4917,
+    0.5316
+   ]
+  },
+  "order of BM25": {
+   "10% of the page": [
+    0.3593,
+    0.337,
+    0.3823
+   ],
+   "20% of the page": [
+    0.4981,
+    0.4771,
+    0.5186
+   ],
+   "30% of the page": [
+    0.5751,
+    0.5573,
+    0.5917
+   ]
+  },
+  "order of ColBERT": {
+   "10% of the page": [
+    0.3599,
+    0.339,
+    0.3825
+   ],
+   "20% of the page": [
+    0.4942,
+    0.4738,
+    0.514
+   ],
+   "30% of the page": [
+    0.5735,
+    0.5562,
+    0.5902
+   ]
+  },
+  "order of the trained scorer": {
+   "10% of the page": [
+    0.3761,
+    0.3542,
+    0.3979
+   ],
+   "20% of the page": [
+    0.507,
+    0.4866,
+    0.5273
+   ],
+   "30% of the page": [
+    0.5819,
+    0.5644,
+    0.5989
+   ]
+  }
+ },
+ "code": {
+  "evidence_rag/__init__.py": "997726abaf0b09c60d3275c291a21729630c985bb5b14a39943cb96f15425aff",
+  "evidence_rag/bm25.py": "ffc1465885e1f63dfba1885d7002e89fb0921f03dd6ebf31292322ab6a26a385",
+  "evidence_rag/boxes.py": "24b24e718a4ca871e2f29a7d99f0343507132112747699d7fcda14460275b728",
+  "evidence_rag/build.py": "c0f933a5e259edcdbabb58e71884d65c2f13e7106616d532ade9684173507e04",
+  "evidence_rag/data.py": "99e84b5a339e2126dc1db60779a36dd81e9541b3222b1da56d6e237ae8594897",
+  "evidence_rag/dense.py": "a45437095e726fa90cb99a3acf32597c86f6addccae67bb67d5d70e67742544a",
+  "evidence_rag/evidence.py": "2f59102eb6344f9ca55c771e88e7892b22f770b1ddf1521b75fa5f6509476fe3",
+  "evidence_rag/late.py": "0c5c4d1a3ec2b38bf6925faec7c91c6720dba3fc63b923c2fa604907b94e6094",
+  "evidence_rag/layout.py": "cf07a3ab96a83c4afb85c7d54777c78b7a58dd77955201ff959e0d04d9b43fdf",
+  "evidence_rag/metrics.py": "7284980d3c1935dc411535f49b89f958ad5d60bf7729e631307ccc5217ae33ab",
+  "evidence_rag/pages.py": "a2b94b8ed8aa6a82fcb89984cb8c3cc43d8346906144ec3358671d66035979e3",
+  "evidence_rag/pdftext.py": "8f1748939a799d46d7f749da750d2c4e893998d0b24d0d79a02688bc690c3255",
+  "evidence_rag/regions.py": "c0253a0a5377903e7d4f43d725d07b4323b05f3d0e92e4164825a747572e0233",
+  "evidence_rag/settings.py": "2d068daf57723d09b99790ebff4e1a2d3e964797baa45d1a8e447210d334f09b",
+  "evidence_rag/signals.py": "76412828e5e99338598f3ae243795abf429ac0c67d4b9455cea61eb5fda05c0d",
+  "evidence_rag/translate.py": "03cdb6f6d6db0072161c48402f987ebc5b797d4a8289c6d52374de0b2c0afd92",
+  "evidence_rag/vision.py": "c8139c3e565664fd6600520e77480b4dba69b370fc2bf61ff1dc35121c9b6a70",
+  "experiments/__init__.py": "ae0095b342543286ec9b347600023ceff935cb494ad30b3e6fb1f2948017278e",
+  "experiments/boxes.py": "46ece01ff9c30c9f8199f0c18a70a66b9e8e3afee980fce34ccbbb0bdebe02e5",
+  "experiments/common.py": "7cda4ccade9e9ebe41aec63e691d40f790a0390bae4a1a099d25d7832aaa383f",
+  "experiments/hiding.py": "70274ef7b989421603da66e237041e25ece45cb0dc7a9ec96a2541e994324868",
+  "experiments/state.py": "5281c595bf827498f76ba1c103079da9d9cc4ccd7b4295edb6dca657f3375c91",
+  "experiments/translate.py": "8d79360ecfc9d932d7e0f283eb43f1ab34b5c59f3ae43469088dbd8d3912f5ca"
+ },
+ "frozen state": "dc71d19ee06fd309d3f003f924a65a5799bc8ec11a011b897ea592486bbaf884"
+}

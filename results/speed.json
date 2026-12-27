@@ -1,0 +1,93 @@
+{
+ "industrial": {
+  "computer": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel, 8 GB memory",
+  "threads": 4,
+  "cores": 8,
+  "questions": 40,
+  "pages": 5244,
+  "short answers": false,
+  "load of other programs, %": {
+   "before": 2.5,
+   "during": 9.1
+  },
+  "memory, GB": {
+   "in memory": 1.08,
+   "asked for": 2.55
+  },
+  "steps": {
+   "read the question (English)": {
+    "median": 0.052,
+    "count": 20,
+    "p95": 0.087
+   },
+   "search": {
+    "median": 1.327,
+    "count": 40,
+    "p95": 1.558
+   },
+   "judge and mark": {
+    "median": 0.046,
+    "count": 40,
+    "p95": 0.067
+   },
+   "page and marks, together": {
+    "median": 1.759,
+    "count": 40,
+    "p95": 2.799
+   },
+   "read the question (German)": {
+    "median": 0.751,
+    "count": 20,
+    "p95": 1.414
+   }
+  }
+ },
+ "hr": {
+  "computer": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel, 8 GB memory",
+  "threads": 4,
+  "cores": 8,
+  "questions": 40,
+  "pages": 1110,
+  "short answers": true,
+  "load of other programs, %": {
+   "before": 3.2,
+   "during": 7.0
+  },
+  "memory, GB": {
+   "in memory": 1.7,
+   "asked for": 4.06
+  },
+  "steps": {
+   "read the question (English)": {
+    "median": 0.06,
+    "count": 20,
+    "p95": 0.083
+   },
+   "search": {
+    "median": 0.349,
+    "count": 40,
+    "p95": 0.491
+   },
+   "judge and mark": {
+    "median": 0.056,
+    "count": 40,
+    "p95": 0.072
+   },
+   "write and check": {
+    "median": 4.258,
+    "count": 23,
+    "p95": 7.681
+   },
+   "page and marks, together": {
+    "median": 0.729,
+    "count": 40,
+    "p95": 1.615
+   },
+   "read the question (German)": {
+    "median": 1.002,
+    "count": 20,
+    "p95": 1.222
+   }
+  }
+ }
+}

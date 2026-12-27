@@ -1,0 +1,88 @@
+{
+ "data": "industrial",
+ "made": "2026-12-27T04:50",
+ "right places": {
+  "en": {
+   "text": [
+    0.318,
+    0.2615,
+    0.3746
+   ],
+   "text and pictures": [
+    0.3392,
+    0.2862,
+    0.3958
+   ],
+   "difference": [
+    0.0212,
+    -0.0071,
+    0.0495
+   ]
+  },
+  "de_en": {
+   "text": [
+    0.2367,
+    0.1873,
+    0.2898
+   ],
+   "text and pictures": [
+    0.2367,
+    0.1873,
+    0.2898
+   ],
+   "difference": [
+    0.0,
+    -0.0283,
+    0.0318
+   ]
+  },
+  "both": {
+   "text": [
+    0.2774,
+    0.2297,
+    0.3269
+   ],
+   "text and pictures": [
+    0.288,
+    0.2403,
+    0.3375
+   ],
+   "difference": [
+    0.0106,
+    -0.0124,
+    0.0353
+   ]
+  }
+ },
+ "code": {
+  "evidence_rag/__init__.py": "997726abaf0b09c60d3275c291a21729630c985bb5b14a39943cb96f15425aff",
+  "evidence_rag/bm25.py": "ffc1465885e1f63dfba1885d7002e89fb0921f03dd6ebf31292322ab6a26a385",
+  "evidence_rag/boxes.py": "24b24e718a4ca871e2f29a7d99f0343507132112747699d7fcda14460275b728",
+  "evidence_rag/build.py": "c0f933a5e259edcdbabb58e71884d65c2f13e7106616d532ade9684173507e04",
+  "evidence_rag/data.py": "99e84b5a339e2126dc1db60779a36dd81e9541b3222b1da56d6e237ae8594897",
+  "evidence_rag/dense.py": "a45437095e726fa90cb99a3acf32597c86f6addccae67bb67d5d70e67742544a",
+  "evidence_rag/evidence.py": "2f59102eb6344f9ca55c771e88e7892b22f770b1ddf1521b75fa5f6509476fe3",
+  "evidence_rag/fusion.py": "ba68bf846d727dfa30e9464c53bc20236c05c9dea9663c6a67c5d04f029cb258",
+  "evidence_rag/late.py": "0c5c4d1a3ec2b38bf6925faec7c91c6720dba3fc63b923c2fa604907b94e6094",
+  "evidence_rag/layout.py": "cf07a3ab96a83c4afb85c7d54777c78b7a58dd77955201ff959e0d04d9b43fdf",
+  "evidence_rag/metrics.py": "7284980d3c1935dc411535f49b89f958ad5d60bf7729e631307ccc5217ae33ab",
+  "evidence_rag/pages.py": "a2b94b8ed8aa6a82fcb89984cb8c3cc43d8346906144ec3358671d66035979e3",
+  "evidence_rag/pdftext.py": "8f1748939a799d46d7f749da750d2c4e893998d0b24d0d79a02688bc690c3255",
+  "evidence_rag/refuse.py": "afeb93545df618c7d7f5c5a85ccd099332e0410f3bf6e038582228f2565a702b",
+  "evidence_rag/regions.py": "c0253a0a5377903e7d4f43d725d07b4323b05f3d0e92e4164825a747572e0233",
+  "evidence_rag/search.py": "93d5bf61700218d549a607f8b54120914617bdd14067fa3ed648fe9f3f954aba",
+  "evidence_rag/settings.py": "2d068daf57723d09b99790ebff4e1a2d3e964797baa45d1a8e447210d334f09b",
+  "evidence_rag/signals.py": "76412828e5e99338598f3ae243795abf429ac0c67d4b9455cea61eb5fda05c0d",
+  "evidence_rag/translate.py": "03cdb6f6d6db0072161c48402f987ebc5b797d4a8289c6d52374de0b2c0afd92",
+  "evidence_rag/vision.py": "c8139c3e565664fd6600520e77480b4dba69b370fc2bf61ff1dc35121c9b6a70",
+  "experiments/__init__.py": "ae0095b342543286ec9b347600023ceff935cb494ad30b3e6fb1f2948017278e",
+  "experiments/common.py": "7cda4ccade9e9ebe41aec63e691d40f790a0390bae4a1a099d25d7832aaa383f",
+  "experiments/compare.py": "1ab2d283c6d9273ad581ef2b777f317f1346526cfa8b4c4f02896fd8d6668208",
+  "experiments/hiding.py": "70274ef7b989421603da66e237041e25ece45cb0dc7a9ec96a2541e994324868",
+  "experiments/outcomes.py": "ca2c8812e56264a98496244b1ffc8fa356997c77cd9fb02c19ee31b955713af6",
+  "experiments/state.py": "5281c595bf827498f76ba1c103079da9d9cc4ccd7b4295edb6dca657f3375c91",
+  "experiments/translate.py": "8d79360ecfc9d932d7e0f283eb43f1ab34b5c59f3ae43469088dbd8d3912f5ca",
+  "experiments/trials.py": "03e50b134f7f88e728e6cd0f52a90ae2796cf88fd3d69c55326a34b489b7f5ae"
+ },
+ "frozen state": "dc71d19ee06fd309d3f003f924a65a5799bc8ec11a011b897ea592486bbaf884"
+}

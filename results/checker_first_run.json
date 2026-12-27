@@ -1,0 +1,23 @@
+{
+ "how": "The first run of experiments.support on the EU reports. It used a smaller 8-bit version of the network, and the test cut off long sources. Both were changed afterwards; the valid numbers are in hr_support.json.",
+ "made": "2026-12-26T11:17",
+ "sentences": 222,
+ "support model agrees, right source": [
+  0.0861,
+  0.0438,
+  0.1318
+ ],
+ "support model agrees, wrong source": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "simple pairs, 8-bit version": {
+  "how": "Not part of the run above: a later test of both versions of the network, after the pass mark was written down.",
+  "made": "2026-12-26T13:37",
+  "follow": 10,
+  "follow, accepted": 7,
+  "do not follow": 20,
+  "do not follow, accepted": 3
+ }
+}

@@ -1,0 +1,268 @@
+{
+ "data": "hr",
+ "made": "2026-12-27T00:59",
+ "questions": 40,
+ "the model says not found": {
+  "complete": [
+   0.475,
+   0.325,
+   0.625
+  ],
+  "topic missing": [
+   0.575,
+   0.425,
+   0.725
+  ],
+  "proof missing": [
+   0.525,
+   0.375,
+   0.675
+  ],
+  "right page": [
+   0.475,
+   0.325,
+   0.625
+  ]
+ },
+ "the judge says not found": {
+  "complete": [
+   0.45,
+   0.3,
+   0.6
+  ],
+  "topic missing": [
+   0.85,
+   0.725,
+   0.95
+  ],
+  "proof missing": [
+   0.75,
+   0.625,
+   0.875
+  ],
+  "right page": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "questions with a proven sentence": {
+  "complete": [
+   0.075,
+   0.0,
+   0.15
+  ],
+  "topic missing": [
+   0.025,
+   0.0,
+   0.075
+  ],
+  "proof missing": [
+   0.025,
+   0.0,
+   0.075
+  ],
+  "right page": [
+   0.125,
+   0.025,
+   0.225
+  ]
+ },
+ "checks": {
+  "complete": {
+   "questions": 22,
+   "answers": 14,
+   "sentences per answer": 1.07,
+   "names its source": [
+    0.8571,
+    0.6429,
+    1.0
+   ],
+   "numbers are in the source": [
+    0.6429,
+    0.4286,
+    0.8571
+   ],
+   "support model agrees": [
+    0.2857,
+    0.0714,
+    0.5
+   ],
+   "all checks": [
+    0.2143,
+    0.0,
+    0.4286
+   ],
+   "numbers are in any of the given places": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source is on a labelled page": [
+    0.5357,
+    0.2857,
+    0.7857
+   ],
+   "source is inside a human box": [
+    0.5357,
+    0.2857,
+    0.7857
+   ]
+  },
+  "topic missing": {
+   "questions": 6,
+   "answers": 4,
+   "sentences per answer": 1.0,
+   "names its source": [
+    0.75,
+    0.25,
+    1.0
+   ],
+   "numbers are in the source": [
+    0.5,
+    0.0,
+    1.0
+   ],
+   "support model agrees": [
+    0.25,
+    0.0,
+    0.75
+   ],
+   "all checks": [
+    0.25,
+    0.0,
+    0.75
+   ],
+   "numbers are in any of the given places": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source is on a labelled page": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source is inside a human box": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "proof missing": {
+   "questions": 10,
+   "answers": 6,
+   "sentences per answer": 1.0,
+   "names its source": [
+    0.6667,
+    0.3333,
+    1.0
+   ],
+   "numbers are in the source": [
+    0.5,
+    0.1667,
+    0.8333
+   ],
+   "support model agrees": [
+    0.1667,
+    0.0,
+    0.5
+   ],
+   "all checks": [
+    0.1667,
+    0.0,
+    0.5
+   ],
+   "numbers are in any of the given places": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "source is on a labelled page": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "source is inside a human box": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "right page": {
+   "questions": 40,
+   "answers": 21,
+   "sentences per answer": 1.24,
+   "names its source": [
+    0.9286,
+    0.8095,
+    1.0
+   ],
+   "numbers are in the source": [
+    0.6905,
+    0.5,
+    0.8571
+   ],
+   "support model agrees": [
+    0.2143,
+    0.0476,
+    0.4048
+   ],
+   "all checks": [
+    0.2143,
+    0.0476,
+    0.4048
+   ],
+   "numbers are in any of the given places": [
+    0.9405,
+    0.8333,
+    1.0
+   ],
+   "source is on a labelled page": [
+    0.9286,
+    0.8095,
+    1.0
+   ],
+   "source is inside a human box": [
+    0.7857,
+    0.619,
+    0.9524
+   ]
+  }
+ },
+ "code": {
+  "evidence_rag/__init__.py": "997726abaf0b09c60d3275c291a21729630c985bb5b14a39943cb96f15425aff",
+  "evidence_rag/answer.py": "45ae1a2e2ab0bc2d6c4578780aa133bbb9312c26e07878db18fe6aa6d9d58556",
+  "evidence_rag/assistant.py": "c49c9cc5b0bc3541fb02ff9d6027232656e85c9d58d02582a3268dcd3d731cea",
+  "evidence_rag/bm25.py": "ffc1465885e1f63dfba1885d7002e89fb0921f03dd6ebf31292322ab6a26a385",
+  "evidence_rag/boxes.py": "24b24e718a4ca871e2f29a7d99f0343507132112747699d7fcda14460275b728",
+  "evidence_rag/build.py": "c0f933a5e259edcdbabb58e71884d65c2f13e7106616d532ade9684173507e04",
+  "evidence_rag/check.py": "a4ecf68d289665aaba0203e1abd4be39c4302200e6d477b4946bdbb685029b87",
+  "evidence_rag/data.py": "99e84b5a339e2126dc1db60779a36dd81e9541b3222b1da56d6e237ae8594897",
+  "evidence_rag/dense.py": "a45437095e726fa90cb99a3acf32597c86f6addccae67bb67d5d70e67742544a",
+  "evidence_rag/evidence.py": "2f59102eb6344f9ca55c771e88e7892b22f770b1ddf1521b75fa5f6509476fe3",
+  "evidence_rag/fusion.py": "ba68bf846d727dfa30e9464c53bc20236c05c9dea9663c6a67c5d04f029cb258",
+  "evidence_rag/language.py": "6185c2a8ac0db2cd516400f951d81a8e9ebbbcd40823628f86a8315428f4b2b3",
+  "evidence_rag/late.py": "0c5c4d1a3ec2b38bf6925faec7c91c6720dba3fc63b923c2fa604907b94e6094",
+  "evidence_rag/layout.py": "cf07a3ab96a83c4afb85c7d54777c78b7a58dd77955201ff959e0d04d9b43fdf",
+  "evidence_rag/metrics.py": "7284980d3c1935dc411535f49b89f958ad5d60bf7729e631307ccc5217ae33ab",
+  "evidence_rag/pages.py": "a2b94b8ed8aa6a82fcb89984cb8c3cc43d8346906144ec3358671d66035979e3",
+  "evidence_rag/pdftext.py": "8f1748939a799d46d7f749da750d2c4e893998d0b24d0d79a02688bc690c3255",
+  "evidence_rag/refuse.py": "afeb93545df618c7d7f5c5a85ccd099332e0410f3bf6e038582228f2565a702b",
+  "evidence_rag/regions.py": "c0253a0a5377903e7d4f43d725d07b4323b05f3d0e92e4164825a747572e0233",
+  "evidence_rag/search.py": "93d5bf61700218d549a607f8b54120914617bdd14067fa3ed648fe9f3f954aba",
+  "evidence_rag/settings.py": "2d068daf57723d09b99790ebff4e1a2d3e964797baa45d1a8e447210d334f09b",
+  "evidence_rag/signals.py": "76412828e5e99338598f3ae243795abf429ac0c67d4b9455cea61eb5fda05c0d",
+  "evidence_rag/translate.py": "03cdb6f6d6db0072161c48402f987ebc5b797d4a8289c6d52374de0b2c0afd92",
+  "evidence_rag/vision.py": "c8139c3e565664fd6600520e77480b4dba69b370fc2bf61ff1dc35121c9b6a70",
+  "experiments/__init__.py": "ae0095b342543286ec9b347600023ceff935cb494ad30b3e6fb1f2948017278e",
+  "experiments/answers.py": "1d5d4b4ffb1125514aba3c8423cb8219bdb0c4aa90793e4ad8965ea1ebc2409c",
+  "experiments/boxes.py": "46ece01ff9c30c9f8199f0c18a70a66b9e8e3afee980fce34ccbbb0bdebe02e5",
+  "experiments/common.py": "7cda4ccade9e9ebe41aec63e691d40f790a0390bae4a1a099d25d7832aaa383f",
+  "experiments/hiding.py": "70274ef7b989421603da66e237041e25ece45cb0dc7a9ec96a2541e994324868",
+  "experiments/outcomes.py": "ca2c8812e56264a98496244b1ffc8fa356997c77cd9fb02c19ee31b955713af6",
+  "experiments/state.py": "5281c595bf827498f76ba1c103079da9d9cc4ccd7b4295edb6dca657f3375c91",
+  "experiments/translate.py": "8d79360ecfc9d932d7e0f283eb43f1ab34b5c59f3ae43469088dbd8d3912f5ca",
+  "experiments/trials.py": "03e50b134f7f88e728e6cd0f52a90ae2796cf88fd3d69c55326a34b489b7f5ae"
+ }
+}

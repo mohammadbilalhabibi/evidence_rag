@@ -1,0 +1,30 @@
+{
+ "industrial": {
+  "the text of a human box repeated on the chosen page": 5,
+  "marked well": 4,
+  "right place as measured": [
+   0.31802120141342755,
+   0.26148409893992935,
+   0.3745583038869258
+  ],
+  "right place if the same text counts": [
+   0.3250883392226148,
+   0.27208480565371024,
+   0.38162544169611307
+  ]
+ },
+ "hr": {
+  "the text of a human box repeated on the chosen page": 2,
+  "marked well": 0,
+  "right place as measured": [
+   0.3710691823899371,
+   0.31761006289308175,
+   0.421462264150943
+  ],
+  "right place if the same text counts": [
+   0.3710691823899371,
+   0.31761006289308175,
+   0.421462264150943
+  ]
+ }
+}

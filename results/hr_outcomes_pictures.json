@@ -1,0 +1,2065 @@
+{
+ "data": "hr",
+ "made": "2026-12-27T00:49",
+ "limits": {
+  "BM25, best score per question length": 0.42602923716926966,
+  "e5-small, best similarity": 0.8917170176969299,
+  "ColBERT, best score": 0.9575998197065124,
+  "page image, best score": 0.6384027014241943,
+  "judge": 0.37831249273376494
+ },
+ "right place from F1": 0.35,
+ "allowed wrong answers": 0.2,
+ "languages": {
+  "en": {
+   "first page labelled": {
+    "order of the search": [
+     0.5723,
+     0.5157,
+     0.6226
+    ],
+    "order of the judge": [
+     0.5912,
+     0.5377,
+     0.6415
+    ]
+   },
+   "right place, every question answered": {
+    "order of the search": [
+     0.4497,
+     0.3994,
+     0.5031
+    ],
+    "order of the judge": [
+     0.4686,
+     0.4151,
+     0.522
+    ]
+   },
+   "right place among the first three pages": [
+    0.717,
+    0.6667,
+    0.7642
+   ],
+   "methods": {
+    "judge": {
+     "AUROC": {
+      "topic missing": [
+       0.8063,
+       0.7745,
+       0.8358
+      ],
+      "proof missing": [
+       0.686,
+       0.6588,
+       0.7117
+      ]
+     },
+     "limit": 0.3783,
+     "ends": {
+      "complete": {
+       "right place": [
+        0.3742,
+        0.3208,
+        0.4277
+       ],
+       "wrong place": [
+        0.3113,
+        0.261,
+        0.3616
+       ],
+       "not found": [
+        0.3145,
+        0.2642,
+        0.3679
+       ],
+       "right among the answers": [
+        0.5459,
+        0.4817,
+        0.6147
+       ]
+      },
+      "topic missing": {
+       "right place": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "wrong place": [
+        0.2107,
+        0.1667,
+        0.2579
+       ],
+       "not found": [
+        0.7893,
+        0.7421,
+        0.8333
+       ]
+      },
+      "proof missing": {
+       "right place": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "wrong place": [
+        0.456,
+        0.4025,
+        0.5094
+       ],
+       "not found": [
+        0.544,
+        0.4906,
+        0.5975
+       ]
+      }
+     },
+     "trade-off": [
+      {
+       "refused": 0.0,
+       "right among the answers": [
+        0.4686,
+        0.4151,
+        0.522
+       ],
+       "wrongly answered, topic missing": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "wrongly answered, proof missing": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "refused": 0.1,
+       "right among the answers": [
+        0.5105,
+        0.4545,
+        0.5699
+       ],
+       "wrongly answered, topic missing": [
+        0.5157,
+        0.4623,
+        0.5723
+       ],
+       "wrongly answered, proof missing": [
+        0.7453,
+        0.698,
+        0.7893
+       ]
+      },
+      {
+       "refused": 0.2,
+       "right among the answers": [
+        0.5276,
+        0.4646,
+        0.5866
+       ],
+       "wrongly answered, topic missing": [
+        0.3836,
+        0.3302,
+        0.4403
+       ],
+       "wrongly answered, proof missing": [
+        0.6006,
+        0.5472,
+        0.6541
+       ]
+      },
+      {
+       "refused": 0.3,
+       "right among the answers": [
+        0.545,
+        0.4775,
+        0.6082
+       ],
+       "wrongly answered, topic missing": [
+        0.2453,
+        0.1981,
+        0.2925
+       ],
+       "wrongly answered, proof missing": [
+        0.4654,
+        0.4119,
+        0.5189
+       ]
+      },
+      {
+       "refused": 0.4,
+       "right among the answers": [
+        0.5602,
+        0.4869,
+        0.6283
+       ],
+       "wrongly answered, topic missing": [
+        0.1604,
+        0.1195,
+        0.2013
+       ],
+       "wrongly answered, proof missing": [
+        0.3176,
+        0.2672,
+        0.3679
+       ]
+      },
+      {
+       "refused": 0.5,
+       "right among the answers": [
+        0.5849,
+        0.5094,
+        0.6604
+       ],
+       "wrongly answered, topic missing": [
+        0.1132,
+        0.0786,
+        0.1478
+       ],
+       "wrongly answered, proof missing": [
+        0.2547,
+        0.2044,
+        0.3019
+       ]
+      }
+     ]
+    },
+    "BM25, best score per question length": {
+     "AUROC": {
+      "topic missing": [
+       0.7405,
+       0.7147,
+       0.7678
+      ],
+      "proof missing": [
+       0.615,
+       0.5948,
+       0.6361
+      ]
+     },
+     "limit": 0.426,
+     "ends": {
+      "complete": {
+       "right place": [
+        0.2484,
+        0.2013,
+        0.2956
+       ],
+       "wrong place": [
+        0.2767,
+        0.2264,
+        0.324
+       ],
+       "not found": [
+        0.4748,
+        0.4214,
+        0.5314
+       ],
+       "right among the answers": [
+        0.4731,
+        0.3952,
+        0.5509
+       ]
+      },
+      "topic missing": {
+       "right place": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "wrong place": [
+        0.1981,
+        0.1541,
+        0.2453
+       ],
+       "not found": [
+        0.8019,
+        0.7547,
+        0.8459
+       ]
+      },
+      "proof missing": {
+       "right place": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "wrong place": [
+        0.3616,
+        0.3113,
+        0.4182
+       ],
+       "not found": [
+        0.6384,
+        0.5818,
+        0.6887
+       ]
+      }
+     },
+     "trade-off": [
+      {
+       "refused": 0.0,
+       "right among the answers": [
+        0.4497,
+        0.3994,
+        0.5031
+       ],
+       "wrongly answered, topic missing": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "wrongly answered, proof missing": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "refused": 0.1,
+       "right among the answers": [
+        0.4545,
+        0.3951,
+        0.514
+       ],
+       "wrongly answered, topic missing": [
+        0.6164,
+        0.5597,
+        0.6667
+       ],
+       "wrongly answered, proof missing": [
+        0.7862,
+        0.7421,
+        0.8302
+       ]
+      },
+      {
+       "refused": 0.2,
+       "right among the answers": [
+        0.4764,
+        0.4134,
+        0.5394
+       ],
+       "wrongly answered, topic missing": [
+        0.434,
+        0.3805,
+        0.4906
+       ],
+       "wrongly answered, proof missing": [
+        0.6132,
+        0.5629,
+        0.6667
+       ]
+      },
+      {
+       "refused": 0.3,
+       "right among the answers": [
+        0.464,
+        0.3964,
+        0.5315
+       ],
+       "wrongly answered, topic missing": [
+        0.3176,
+        0.2673,
+        0.3711
+       ],
+       "wrongly answered, proof missing": [
+        0.5157,
+        0.4623,
+        0.5723
+       ]
+      },
+      {
+       "refused": 0.4,
+       "right among the answers": [
+        0.4921,
+        0.4241,
+        0.5654
+       ],
+       "wrongly answered, topic missing": [
+        0.2421,
+        0.195,
+        0.2925
+       ],
+       "wrongly answered, proof missing": [
+        0.4182,
+        0.3679,
+        0.4717
+       ]
+      },
+      {
+       "refused": 0.5,
+       "right among the answers": [
+        0.478,
+        0.4025,
+        0.5535
+       ],
+       "wrongly answered, topic missing": [
+        0.1824,
+        0.1415,
+        0.2264
+       ],
+       "wrongly answered, proof missing": [
+        0.3396,
+        0.2893,
+        0.3962
+       ]
+      }
+     ]
+    },
+    "e5-small, best similarity": {
+     "AUROC": {
+      "topic missing": [
+       0.7263,
+       0.7028,
+       0.7493
+      ],
+      "proof missing": [
+       0.6274,
+       0.6089,
+       0.6484
+      ]
+     },
+     "limit": 0.8917,
+     "ends": {
+      "complete": {
+       "right place": [
+        0.283,
+        0.2358,
+        0.3334
+       ],
+       "wrong place": [
+        0.2547,
+        0.2075,
+        0.305
+       ],
+       "not found": [
+        0.4623,
+        0.4057,
+        0.5189
+       ],
+       "right among the answers": [
+        0.5263,
+        0.4503,
+        0.6023
+       ]
+      },
+      "topic missing": {
+       "right place": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "wrong place": [
+        0.195,
+        0.1509,
+        0.239
+       ],
+       "not found": [
+        0.805,
+        0.761,
+        0.8491
+       ]
+      },
+      "proof missing": {
+       "right place": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "wrong place": [
+        0.327,
+        0.2767,
+        0.3805
+       ],
+       "not found": [
+        0.673,
+        0.6195,
+        0.7233
+       ]
+      }
+     },
+     "trade-off": [
+      {
+       "refused": 0.0,
+       "right among the answers": [
+        0.4497,
+        0.3994,
+        0.5031
+       ],
+       "wrongly answered, topic missing": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "wrongly answered, proof missing": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "refused": 0.1,
+       "right among the answers": [
+        0.465,
+        0.4056,
+        0.521
+       ],
+       "wrongly answered, topic missing": [
+        0.6761,
+        0.6289,
+        0.7264
+       ],
+       "wrongly answered, proof missing": [
+        0.7956,
+        0.7516,
+        0.8396
+       ]
+      },
+      {
+       "refused": 0.2,
+       "right among the answers": [
+        0.4803,
+        0.4172,
+        0.5394
+       ],
+       "wrongly answered, topic missing": [
+        0.4937,
+        0.4403,
+        0.5503
+       ],
+       "wrongly answered, proof missing": [
+        0.6604,
+        0.6101,
+        0.7107
+       ]
+      },
+      {
+       "refused": 0.3,
+       "right among the answers": [
+        0.5045,
+        0.4369,
+        0.5677
+       ],
+       "wrongly answered, topic missing": [
+        0.3553,
+        0.3019,
+        0.4088
+       ],
+       "wrongly answered, proof missing": [
+        0.5283,
+        0.4748,
+        0.5818
+       ]
+      },
+      {
+       "refused": 0.4,
+       "right among the answers": [
+        0.5079,
+        0.4293,
+        0.5812
+       ],
+       "wrongly answered, topic missing": [
+        0.2453,
+        0.1981,
+        0.2925
+       ],
+       "wrongly answered, proof missing": [
+        0.3774,
+        0.3239,
+        0.4308
+       ]
+      },
+      {
+       "refused": 0.5,
+       "right among the answers": [
+        0.5283,
+        0.4528,
+        0.6038
+       ],
+       "wrongly answered, topic missing": [
+        0.1824,
+        0.1414,
+        0.2264
+       ],
+       "wrongly answered, proof missing": [
+        0.3019,
+        0.2516,
+        0.3522
+       ]
+      }
+     ]
+    },
+    "ColBERT, best score": {
+     "AUROC": {
+      "topic missing": [
+       0.6886,
+       0.6671,
+       0.7121
+      ],
+      "proof missing": [
+       0.605,
+       0.5903,
+       0.6211
+      ]
+     },
+     "limit": 0.9576,
+     "ends": {
+      "complete": {
+       "right place": [
+        0.173,
+        0.1321,
+        0.2138
+       ],
+       "wrong place": [
+        0.1981,
+        0.1541,
+        0.2421
+       ],
+       "not found": [
+        0.6289,
+        0.5786,
+        0.6793
+       ],
+       "right among the answers": [
+        0.4661,
+        0.3729,
+        0.5593
+       ]
+      },
+      "topic missing": {
+       "right place": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "wrong place": [
+        0.1824,
+        0.1415,
+        0.2264
+       ],
+       "not found": [
+        0.8176,
+        0.7736,
+        0.8585
+       ]
+      },
+      "proof missing": {
+       "right place": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "wrong place": [
+        0.261,
+        0.2138,
+        0.3113
+       ],
+       "not found": [
+        0.739,
+        0.6887,
+        0.7862
+       ]
+      }
+     },
+     "trade-off": [
+      {
+       "refused": 0.0,
+       "right among the answers": [
+        0.4497,
+        0.3994,
+        0.5031
+       ],
+       "wrongly answered, topic missing": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "wrongly answered, proof missing": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "refused": 0.1,
+       "right among the answers": [
+        0.4545,
+        0.3916,
+        0.5105
+       ],
+       "wrongly answered, topic missing": [
+        0.695,
+        0.6477,
+        0.7453
+       ],
+       "wrongly answered, proof missing": [
+        0.7987,
+        0.7579,
+        0.8396
+       ]
+      },
+      {
+       "refused": 0.2,
+       "right among the answers": [
+        0.4606,
+        0.3976,
+        0.5236
+       ],
+       "wrongly answered, topic missing": [
+        0.5409,
+        0.4843,
+        0.5944
+       ],
+       "wrongly answered, proof missing": [
+        0.6541,
+        0.6038,
+        0.7044
+       ]
+      },
+      {
+       "refused": 0.3,
+       "right among the answers": [
+        0.4459,
+        0.3784,
+        0.509
+       ],
+       "wrongly answered, topic missing": [
+        0.4151,
+        0.3585,
+        0.4717
+       ],
+       "wrongly answered, proof missing": [
+        0.5566,
+        0.5063,
+        0.6132
+       ]
+      },
+      {
+       "refused": 0.4,
+       "right among the answers": [
+        0.4503,
+        0.3822,
+        0.5237
+       ],
+       "wrongly answered, topic missing": [
+        0.3302,
+        0.2767,
+        0.3836
+       ],
+       "wrongly answered, proof missing": [
+        0.456,
+        0.4025,
+        0.5126
+       ]
+      },
+      {
+       "refused": 0.5,
+       "right among the answers": [
+        0.4591,
+        0.3774,
+        0.5346
+       ],
+       "wrongly answered, topic missing": [
+        0.2642,
+        0.2169,
+        0.3176
+       ],
+       "wrongly answered, proof missing": [
+        0.3648,
+        0.3113,
+        0.4182
+       ]
+      }
+     ]
+    },
+    "page image, best score": {
+     "AUROC": {
+      "topic missing": [
+       0.7101,
+       0.686,
+       0.7328
+      ],
+      "proof missing": [
+       0.6093,
+       0.591,
+       0.6281
+      ]
+     },
+     "limit": 0.6384,
+     "ends": {
+      "complete": {
+       "right place": [
+        0.2075,
+        0.1635,
+        0.2517
+       ],
+       "wrong place": [
+        0.2704,
+        0.2201,
+        0.3208
+       ],
+       "not found": [
+        0.522,
+        0.4717,
+        0.5786
+       ],
+       "right among the answers": [
+        0.4342,
+        0.3553,
+        0.5197
+       ]
+      },
+      "topic missing": {
+       "right place": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "wrong place": [
+        0.195,
+        0.1509,
+        0.239
+       ],
+       "not found": [
+        0.805,
+        0.761,
+        0.8491
+       ]
+      },
+      "proof missing": {
+       "right place": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "wrong place": [
+        0.327,
+        0.2767,
+        0.3774
+       ],
+       "not found": [
+        0.673,
+        0.6226,
+        0.7233
+       ]
+      }
+     },
+     "trade-off": [
+      {
+       "refused": 0.0,
+       "right among the answers": [
+        0.4497,
+        0.3994,
+        0.5031
+       ],
+       "wrongly answered, topic missing": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "wrongly answered, proof missing": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "refused": 0.1,
+       "right among the answers": [
+        0.458,
+        0.4021,
+        0.514
+       ],
+       "wrongly answered, topic missing": [
+        0.6824,
+        0.6321,
+        0.7327
+       ],
+       "wrongly answered, proof missing": [
+        0.8082,
+        0.7642,
+        0.8491
+       ]
+      },
+      {
+       "refused": 0.2,
+       "right among the answers": [
+        0.4488,
+        0.3898,
+        0.5079
+       ],
+       "wrongly answered, topic missing": [
+        0.5126,
+        0.456,
+        0.5692
+       ],
+       "wrongly answered, proof missing": [
+        0.6635,
+        0.6101,
+        0.7138
+       ]
+      },
+      {
+       "refused": 0.3,
+       "right among the answers": [
+        0.4505,
+        0.3874,
+        0.518
+       ],
+       "wrongly answered, topic missing": [
+        0.3899,
+        0.3365,
+        0.4465
+       ],
+       "wrongly answered, proof missing": [
+        0.5535,
+        0.4969,
+        0.6069
+       ]
+      },
+      {
+       "refused": 0.4,
+       "right among the answers": [
+        0.4346,
+        0.3665,
+        0.5026
+       ],
+       "wrongly answered, topic missing": [
+        0.2925,
+        0.2421,
+        0.3428
+       ],
+       "wrongly answered, proof missing": [
+        0.4403,
+        0.3836,
+        0.4937
+       ]
+      },
+      {
+       "refused": 0.5,
+       "right among the answers": [
+        0.4277,
+        0.3522,
+        0.5031
+       ],
+       "wrongly answered, topic missing": [
+        0.2296,
+        0.1824,
+        0.2767
+       ],
+       "wrongly answered, proof missing": [
+        0.3396,
+        0.2893,
+        0.3931
+       ]
+      }
+     ]
+    }
+   },
+   "chance and truth": [
+    [
+     0.2465,
+     0.2344,
+     64.0
+    ],
+    [
+     0.3696,
+     0.4286,
+     63.0
+    ],
+    [
+     0.4625,
+     0.4375,
+     64.0
+    ],
+    [
+     0.5647,
+     0.619,
+     63.0
+    ],
+    [
+     0.7076,
+     0.625,
+     64.0
+    ]
+   ]
+  },
+  "de_en": {
+   "first page labelled": {
+    "order of the search": [
+     0.5377,
+     0.4843,
+     0.5881
+    ],
+    "order of the judge": [
+     0.5535,
+     0.5,
+     0.6069
+    ]
+   },
+   "right place, every question answered": {
+    "order of the search": [
+     0.4057,
+     0.3522,
+     0.4591
+    ],
+    "order of the judge": [
+     0.4308,
+     0.3742,
+     0.4843
+    ]
+   },
+   "right place among the first three pages": [
+    0.6635,
+    0.6101,
+    0.7138
+   ],
+   "methods": {
+    "judge": {
+     "AUROC": {
+      "topic missing": [
+       0.7748,
+       0.7443,
+       0.8053
+      ],
+      "proof missing": [
+       0.6736,
+       0.6465,
+       0.7005
+      ]
+     },
+     "limit": 0.3783,
+     "ends": {
+      "complete": {
+       "right place": [
+        0.3176,
+        0.2673,
+        0.3679
+       ],
+       "wrong place": [
+        0.2673,
+        0.217,
+        0.3176
+       ],
+       "not found": [
+        0.4151,
+        0.3616,
+        0.4686
+       ],
+       "right among the answers": [
+        0.543,
+        0.4677,
+        0.6129
+       ]
+      },
+      "topic missing": {
+       "right place": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "wrong place": [
+        0.1887,
+        0.1447,
+        0.2328
+       ],
+       "not found": [
+        0.8113,
+        0.7672,
+        0.8553
+       ]
+      },
+      "proof missing": {
+       "right place": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "wrong place": [
+        0.3176,
+        0.2673,
+        0.3711
+       ],
+       "not found": [
+        0.6824,
+        0.6289,
+        0.7327
+       ]
+      }
+     },
+     "trade-off": [
+      {
+       "refused": 0.0,
+       "right among the answers": [
+        0.4308,
+        0.3742,
+        0.4843
+       ],
+       "wrongly answered, topic missing": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "wrongly answered, proof missing": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "refused": 0.1,
+       "right among the answers": [
+        0.4615,
+        0.4056,
+        0.521
+       ],
+       "wrongly answered, topic missing": [
+        0.566,
+        0.5126,
+        0.6195
+       ],
+       "wrongly answered, proof missing": [
+        0.7516,
+        0.7044,
+        0.7987
+       ]
+      },
+      {
+       "refused": 0.2,
+       "right among the answers": [
+        0.4843,
+        0.4213,
+        0.5433
+       ],
+       "wrongly answered, topic missing": [
+        0.3962,
+        0.3396,
+        0.4528
+       ],
+       "wrongly answered, proof missing": [
+        0.6006,
+        0.5472,
+        0.6509
+       ]
+      },
+      {
+       "refused": 0.3,
+       "right among the answers": [
+        0.5225,
+        0.455,
+        0.5856
+       ],
+       "wrongly answered, topic missing": [
+        0.3019,
+        0.2516,
+        0.3553
+       ],
+       "wrongly answered, proof missing": [
+        0.4623,
+        0.4088,
+        0.5158
+       ]
+      },
+      {
+       "refused": 0.4,
+       "right among the answers": [
+        0.5393,
+        0.466,
+        0.6073
+       ],
+       "wrongly answered, topic missing": [
+        0.1918,
+        0.1478,
+        0.2358
+       ],
+       "wrongly answered, proof missing": [
+        0.3333,
+        0.283,
+        0.3868
+       ]
+      },
+      {
+       "refused": 0.5,
+       "right among the answers": [
+        0.5723,
+        0.4969,
+        0.6415
+       ],
+       "wrongly answered, topic missing": [
+        0.1478,
+        0.1101,
+        0.1887
+       ],
+       "wrongly answered, proof missing": [
+        0.261,
+        0.2138,
+        0.3082
+       ]
+      }
+     ]
+    },
+    "BM25, best score per question length": {
+     "AUROC": {
+      "topic missing": [
+       0.715,
+       0.69,
+       0.742
+      ],
+      "proof missing": [
+       0.6125,
+       0.5923,
+       0.6322
+      ]
+     },
+     "limit": 0.426,
+     "ends": {
+      "complete": {
+       "right place": [
+        0.217,
+        0.1698,
+        0.2642
+       ],
+       "wrong place": [
+        0.2642,
+        0.217,
+        0.3145
+       ],
+       "not found": [
+        0.5189,
+        0.4623,
+        0.5723
+       ],
+       "right among the answers": [
+        0.451,
+        0.366,
+        0.5294
+       ]
+      },
+      "topic missing": {
+       "right place": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "wrong place": [
+        0.2013,
+        0.1572,
+        0.2484
+       ],
+       "not found": [
+        0.7987,
+        0.7516,
+        0.8428
+       ]
+      },
+      "proof missing": {
+       "right place": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "wrong place": [
+        0.327,
+        0.2767,
+        0.3805
+       ],
+       "not found": [
+        0.673,
+        0.6195,
+        0.7233
+       ]
+      }
+     },
+     "trade-off": [
+      {
+       "refused": 0.0,
+       "right among the answers": [
+        0.4057,
+        0.3522,
+        0.4591
+       ],
+       "wrongly answered, topic missing": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "wrongly answered, proof missing": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "refused": 0.1,
+       "right among the answers": [
+        0.4196,
+        0.3636,
+        0.479
+       ],
+       "wrongly answered, topic missing": [
+        0.6761,
+        0.6258,
+        0.7264
+       ],
+       "wrongly answered, proof missing": [
+        0.8113,
+        0.7673,
+        0.8553
+       ]
+      },
+      {
+       "refused": 0.2,
+       "right among the answers": [
+        0.4173,
+        0.3583,
+        0.4803
+       ],
+       "wrongly answered, topic missing": [
+        0.4937,
+        0.4371,
+        0.5472
+       ],
+       "wrongly answered, proof missing": [
+        0.6415,
+        0.5881,
+        0.6918
+       ]
+      },
+      {
+       "refused": 0.3,
+       "right among the answers": [
+        0.4189,
+        0.3514,
+        0.4821
+       ],
+       "wrongly answered, topic missing": [
+        0.3396,
+        0.2893,
+        0.3931
+       ],
+       "wrongly answered, proof missing": [
+        0.522,
+        0.4686,
+        0.5755
+       ]
+      },
+      {
+       "refused": 0.4,
+       "right among the answers": [
+        0.4188,
+        0.3508,
+        0.4817
+       ],
+       "wrongly answered, topic missing": [
+        0.2893,
+        0.239,
+        0.3396
+       ],
+       "wrongly answered, proof missing": [
+        0.4403,
+        0.3868,
+        0.4937
+       ]
+      },
+      {
+       "refused": 0.5,
+       "right among the answers": [
+        0.4528,
+        0.3711,
+        0.5283
+       ],
+       "wrongly answered, topic missing": [
+        0.2107,
+        0.1667,
+        0.2579
+       ],
+       "wrongly answered, proof missing": [
+        0.3585,
+        0.3082,
+        0.4119
+       ]
+      }
+     ]
+    },
+    "e5-small, best similarity": {
+     "AUROC": {
+      "topic missing": [
+       0.6862,
+       0.6642,
+       0.7104
+      ],
+      "proof missing": [
+       0.6145,
+       0.5963,
+       0.6359
+      ]
+     },
+     "limit": 0.8917,
+     "ends": {
+      "complete": {
+       "right place": [
+        0.2358,
+        0.1918,
+        0.283
+       ],
+       "wrong place": [
+        0.2358,
+        0.1887,
+        0.2862
+       ],
+       "not found": [
+        0.5283,
+        0.4717,
+        0.5818
+       ],
+       "right among the answers": [
+        0.5,
+        0.42,
+        0.58
+       ]
+      },
+      "topic missing": {
+       "right place": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "wrong place": [
+        0.2044,
+        0.1604,
+        0.2484
+       ],
+       "not found": [
+        0.7956,
+        0.7516,
+        0.8396
+       ]
+      },
+      "proof missing": {
+       "right place": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "wrong place": [
+        0.2736,
+        0.2264,
+        0.3239
+       ],
+       "not found": [
+        0.7264,
+        0.6761,
+        0.7736
+       ]
+      }
+     },
+     "trade-off": [
+      {
+       "refused": 0.0,
+       "right among the answers": [
+        0.4057,
+        0.3522,
+        0.4591
+       ],
+       "wrongly answered, topic missing": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "wrongly answered, proof missing": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "refused": 0.1,
+       "right among the answers": [
+        0.4196,
+        0.3601,
+        0.4755
+       ],
+       "wrongly answered, topic missing": [
+        0.7075,
+        0.6572,
+        0.7579
+       ],
+       "wrongly answered, proof missing": [
+        0.805,
+        0.761,
+        0.846
+       ]
+      },
+      {
+       "refused": 0.2,
+       "right among the answers": [
+        0.4252,
+        0.3661,
+        0.4882
+       ],
+       "wrongly answered, topic missing": [
+        0.5503,
+        0.4937,
+        0.6038
+       ],
+       "wrongly answered, proof missing": [
+        0.6761,
+        0.6258,
+        0.7296
+       ]
+      },
+      {
+       "refused": 0.3,
+       "right among the answers": [
+        0.4459,
+        0.3829,
+        0.5091
+       ],
+       "wrongly answered, topic missing": [
+        0.434,
+        0.3805,
+        0.4906
+       ],
+       "wrongly answered, proof missing": [
+        0.5472,
+        0.4969,
+        0.6038
+       ]
+      },
+      {
+       "refused": 0.4,
+       "right among the answers": [
+        0.4607,
+        0.3874,
+        0.534
+       ],
+       "wrongly answered, topic missing": [
+        0.3491,
+        0.2987,
+        0.4025
+       ],
+       "wrongly answered, proof missing": [
+        0.4528,
+        0.3994,
+        0.5063
+       ]
+      },
+      {
+       "refused": 0.5,
+       "right among the answers": [
+        0.4717,
+        0.3962,
+        0.5472
+       ],
+       "wrongly answered, topic missing": [
+        0.2327,
+        0.1855,
+        0.2799
+       ],
+       "wrongly answered, proof missing": [
+        0.3145,
+        0.2642,
+        0.3648
+       ]
+      }
+     ]
+    },
+    "ColBERT, best score": {
+     "AUROC": {
+      "topic missing": [
+       0.6497,
+       0.6303,
+       0.6703
+      ],
+      "proof missing": [
+       0.5876,
+       0.5734,
+       0.6036
+      ]
+     },
+     "limit": 0.9576,
+     "ends": {
+      "complete": {
+       "right place": [
+        0.1415,
+        0.1069,
+        0.1792
+       ],
+       "wrong place": [
+        0.1918,
+        0.1509,
+        0.2358
+       ],
+       "not found": [
+        0.6667,
+        0.6164,
+        0.7171
+       ],
+       "right among the answers": [
+        0.4245,
+        0.3302,
+        0.5189
+       ]
+      },
+      "topic missing": {
+       "right place": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "wrong place": [
+        0.217,
+        0.173,
+        0.2673
+       ],
+       "not found": [
+        0.783,
+        0.7327,
+        0.827
+       ]
+      },
+      "proof missing": {
+       "right place": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "wrong place": [
+        0.2547,
+        0.2107,
+        0.305
+       ],
+       "not found": [
+        0.7453,
+        0.695,
+        0.7893
+       ]
+      }
+     },
+     "trade-off": [
+      {
+       "refused": 0.0,
+       "right among the answers": [
+        0.4057,
+        0.3522,
+        0.4591
+       ],
+       "wrongly answered, topic missing": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "wrongly answered, proof missing": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "refused": 0.1,
+       "right among the answers": [
+        0.4091,
+        0.3497,
+        0.465
+       ],
+       "wrongly answered, topic missing": [
+        0.7358,
+        0.6886,
+        0.783
+       ],
+       "wrongly answered, proof missing": [
+        0.7956,
+        0.7516,
+        0.8396
+       ]
+      },
+      {
+       "refused": 0.2,
+       "right among the answers": [
+        0.4055,
+        0.3425,
+        0.4646
+       ],
+       "wrongly answered, topic missing": [
+        0.5881,
+        0.5346,
+        0.6415
+       ],
+       "wrongly answered, proof missing": [
+        0.7013,
+        0.6509,
+        0.7516
+       ]
+      },
+      {
+       "refused": 0.3,
+       "right among the answers": [
+        0.4054,
+        0.3423,
+        0.4685
+       ],
+       "wrongly answered, topic missing": [
+        0.4686,
+        0.4182,
+        0.5252
+       ],
+       "wrongly answered, proof missing": [
+        0.5786,
+        0.5252,
+        0.6321
+       ]
+      },
+      {
+       "refused": 0.4,
+       "right among the answers": [
+        0.4031,
+        0.3351,
+        0.4712
+       ],
+       "wrongly answered, topic missing": [
+        0.3711,
+        0.3208,
+        0.4277
+       ],
+       "wrongly answered, proof missing": [
+        0.4811,
+        0.4277,
+        0.5377
+       ]
+      },
+      {
+       "refused": 0.5,
+       "right among the answers": [
+        0.4025,
+        0.3269,
+        0.478
+       ],
+       "wrongly answered, topic missing": [
+        0.2956,
+        0.2484,
+        0.3491
+       ],
+       "wrongly answered, proof missing": [
+        0.3679,
+        0.3176,
+        0.4215
+       ]
+      }
+     ]
+    },
+    "page image, best score": {
+     "AUROC": {
+      "topic missing": [
+       0.6708,
+       0.6472,
+       0.694
+      ],
+      "proof missing": [
+       0.593,
+       0.5759,
+       0.6102
+      ]
+     },
+     "limit": 0.6384,
+     "ends": {
+      "complete": {
+       "right place": [
+        0.1541,
+        0.1164,
+        0.195
+       ],
+       "wrong place": [
+        0.2421,
+        0.1981,
+        0.2894
+       ],
+       "not found": [
+        0.6038,
+        0.5503,
+        0.6541
+       ],
+       "right among the answers": [
+        0.3889,
+        0.3016,
+        0.4762
+       ]
+      },
+      "topic missing": {
+       "right place": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "wrong place": [
+        0.2044,
+        0.1635,
+        0.2484
+       ],
+       "not found": [
+        0.7956,
+        0.7516,
+        0.8365
+       ]
+      },
+      "proof missing": {
+       "right place": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "wrong place": [
+        0.2673,
+        0.2201,
+        0.3145
+       ],
+       "not found": [
+        0.7327,
+        0.6855,
+        0.7799
+       ]
+      }
+     },
+     "trade-off": [
+      {
+       "refused": 0.0,
+       "right among the answers": [
+        0.4057,
+        0.3522,
+        0.4591
+       ],
+       "wrongly answered, topic missing": [
+        1.0,
+        1.0,
+        1.0
+       ],
+       "wrongly answered, proof missing": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      {
+       "refused": 0.1,
+       "right among the answers": [
+        0.3951,
+        0.3357,
+        0.451
+       ],
+       "wrongly answered, topic missing": [
+        0.6792,
+        0.632,
+        0.7296
+       ],
+       "wrongly answered, proof missing": [
+        0.8082,
+        0.7642,
+        0.8491
+       ]
+      },
+      {
+       "refused": 0.2,
+       "right among the answers": [
+        0.4094,
+        0.3465,
+        0.4685
+       ],
+       "wrongly answered, topic missing": [
+        0.5818,
+        0.5283,
+        0.6322
+       ],
+       "wrongly answered, proof missing": [
+        0.7075,
+        0.6572,
+        0.7547
+       ]
+      },
+      {
+       "refused": 0.3,
+       "right among the answers": [
+        0.4144,
+        0.3514,
+        0.473
+       ],
+       "wrongly answered, topic missing": [
+        0.4403,
+        0.3868,
+        0.4969
+       ],
+       "wrongly answered, proof missing": [
+        0.5755,
+        0.522,
+        0.6289
+       ]
+      },
+      {
+       "refused": 0.4,
+       "right among the answers": [
+        0.4136,
+        0.3455,
+        0.4817
+       ],
+       "wrongly answered, topic missing": [
+        0.3805,
+        0.327,
+        0.4371
+       ],
+       "wrongly answered, proof missing": [
+        0.4906,
+        0.434,
+        0.544
+       ]
+      },
+      {
+       "refused": 0.5,
+       "right among the answers": [
+        0.4088,
+        0.3333,
+        0.4843
+       ],
+       "wrongly answered, topic missing": [
+        0.2893,
+        0.2421,
+        0.3396
+       ],
+       "wrongly answered, proof missing": [
+        0.3868,
+        0.3365,
+        0.4403
+       ]
+      }
+     ]
+    }
+   },
+   "chance and truth": [
+    [
+     0.2214,
+     0.2188,
+     64.0
+    ],
+    [
+     0.3249,
+     0.3175,
+     63.0
+    ],
+    [
+     0.4118,
+     0.4375,
+     64.0
+    ],
+    [
+     0.5159,
+     0.5714,
+     63.0
+    ],
+    [
+     0.6718,
+     0.6094,
+     64.0
+    ]
+   ]
+  }
+ },
+ "both languages together": {
+  "wrongly answered, topic missing": [
+   0.1997,
+   0.1603,
+   0.2406
+  ],
+  "wrongly answered, proof missing": [
+   0.3868,
+   0.3396,
+   0.434
+  ]
+ },
+ "questions by author": {
+  "people": {
+   "questions": 167,
+   "right place, en": [
+    0.3653,
+    0.2933,
+    0.4431
+   ],
+   "right place, de_en": [
+    0.3174,
+    0.2455,
+    0.3892
+   ]
+  },
+  "a language model": {
+   "questions": 151,
+   "right place, en": [
+    0.3841,
+    0.3113,
+    0.4636
+   ],
+   "right place, de_en": [
+    0.3179,
+    0.245,
+    0.3907
+   ]
+  }
+ },
+ "signals": 27,
+ "weights": {
+  "together": 0.214,
+  "colbert_z": 0.159,
+  "e5_score": 0.139,
+  "expected": 0.11,
+  "e5_z": 0.106,
+  "fused": 0.104,
+  "bm25_z": 0.094,
+  "marked": 0.092,
+  "near": 0.09,
+  "colbert_first": 0.068,
+  "e5_first": 0.064,
+  "colbert_score": 0.056,
+  "vision_first": 0.056,
+  "unit_share": 0.051,
+  "vision_score": 0.05,
+  "unit_late": 0.042,
+  "bm25_first": 0.037,
+  "e5_lead": -0.028,
+  "page_cover": -0.024,
+  "bm25_score": 0.022,
+  "bm25_per_word": 0.022,
+  "vision_z": 0.019,
+  "known": -0.015,
+  "unit_cover": 0.015,
+  "bm25_lead": -0.001,
+  "vision_lead": -0.001,
+  "colbert_lead": 0.001
+ },
+ "code": {
+  "evidence_rag/__init__.py": "997726abaf0b09c60d3275c291a21729630c985bb5b14a39943cb96f15425aff",
+  "evidence_rag/bm25.py": "ffc1465885e1f63dfba1885d7002e89fb0921f03dd6ebf31292322ab6a26a385",
+  "evidence_rag/boxes.py": "24b24e718a4ca871e2f29a7d99f0343507132112747699d7fcda14460275b728",
+  "evidence_rag/build.py": "c0f933a5e259edcdbabb58e71884d65c2f13e7106616d532ade9684173507e04",
+  "evidence_rag/data.py": "99e84b5a339e2126dc1db60779a36dd81e9541b3222b1da56d6e237ae8594897",
+  "evidence_rag/dense.py": "a45437095e726fa90cb99a3acf32597c86f6addccae67bb67d5d70e67742544a",
+  "evidence_rag/evidence.py": "2f59102eb6344f9ca55c771e88e7892b22f770b1ddf1521b75fa5f6509476fe3",
+  "evidence_rag/fusion.py": "ba68bf846d727dfa30e9464c53bc20236c05c9dea9663c6a67c5d04f029cb258",
+  "evidence_rag/late.py": "0c5c4d1a3ec2b38bf6925faec7c91c6720dba3fc63b923c2fa604907b94e6094",
+  "evidence_rag/layout.py": "cf07a3ab96a83c4afb85c7d54777c78b7a58dd77955201ff959e0d04d9b43fdf",
+  "evidence_rag/metrics.py": "7284980d3c1935dc411535f49b89f958ad5d60bf7729e631307ccc5217ae33ab",
+  "evidence_rag/pages.py": "a2b94b8ed8aa6a82fcb89984cb8c3cc43d8346906144ec3358671d66035979e3",
+  "evidence_rag/pdftext.py": "8f1748939a799d46d7f749da750d2c4e893998d0b24d0d79a02688bc690c3255",
+  "evidence_rag/refuse.py": "afeb93545df618c7d7f5c5a85ccd099332e0410f3bf6e038582228f2565a702b",
+  "evidence_rag/regions.py": "c0253a0a5377903e7d4f43d725d07b4323b05f3d0e92e4164825a747572e0233",
+  "evidence_rag/search.py": "93d5bf61700218d549a607f8b54120914617bdd14067fa3ed648fe9f3f954aba",
+  "evidence_rag/settings.py": "2d068daf57723d09b99790ebff4e1a2d3e964797baa45d1a8e447210d334f09b",
+  "evidence_rag/signals.py": "76412828e5e99338598f3ae243795abf429ac0c67d4b9455cea61eb5fda05c0d",
+  "evidence_rag/translate.py": "03cdb6f6d6db0072161c48402f987ebc5b797d4a8289c6d52374de0b2c0afd92",
+  "evidence_rag/vision.py": "c8139c3e565664fd6600520e77480b4dba69b370fc2bf61ff1dc35121c9b6a70",
+  "experiments/__init__.py": "ae0095b342543286ec9b347600023ceff935cb494ad30b3e6fb1f2948017278e",
+  "experiments/boxes.py": "46ece01ff9c30c9f8199f0c18a70a66b9e8e3afee980fce34ccbbb0bdebe02e5",
+  "experiments/common.py": "7cda4ccade9e9ebe41aec63e691d40f790a0390bae4a1a099d25d7832aaa383f",
+  "experiments/hiding.py": "70274ef7b989421603da66e237041e25ece45cb0dc7a9ec96a2541e994324868",
+  "experiments/outcomes.py": "ca2c8812e56264a98496244b1ffc8fa356997c77cd9fb02c19ee31b955713af6",
+  "experiments/state.py": "5281c595bf827498f76ba1c103079da9d9cc4ccd7b4295edb6dca657f3375c91",
+  "experiments/translate.py": "8d79360ecfc9d932d7e0f283eb43f1ab34b5c59f3ae43469088dbd8d3912f5ca",
+  "experiments/trials.py": "03e50b134f7f88e728e6cd0f52a90ae2796cf88fd3d69c55326a34b489b7f5ae"
+ }
+}

@@ -1,0 +1,423 @@
+{
+ "data": "hr",
+ "made": "2026-12-27T00:38",
+ "pages": 1728,
+ "questions": 318,
+ "labelled pages without a human box, left out": 3,
+ "pages without any unit, counted as 0": 0,
+ "questions with pages in two parts of the cross-validation": 14,
+ "two people": {
+  "pages": 281,
+  "questions": 61,
+  "f1": [
+   0.6225,
+   0.5756,
+   0.6687
+  ],
+  "iou": [
+   0.5031,
+   0.4528,
+   0.5529
+  ],
+  "share of pairs with F1 of at least 0.35": 0.8078
+ },
+ "methods": {
+  "whole page": {
+   "f1": [
+    0.2979,
+    0.2808,
+    0.315
+   ],
+   "f1 per labelled page": 0.3578,
+   "iou": [
+    0.1951,
+    0.1813,
+    0.209
+   ],
+   "f1 by kind": {
+    "text only": [
+     0.2448,
+     0.2292,
+     0.26
+    ],
+    "table": [
+     0.3816,
+     0.3364,
+     0.4255
+    ],
+    "chart": [
+     0.5395,
+     0.5101,
+     0.5706
+    ],
+    "picture": [
+     0.581,
+     0.5079,
+     0.6478
+    ]
+   },
+   "f1 on pages marked by two people": [
+    0.3545,
+    0.3184,
+    0.3915
+   ]
+  },
+  "all text and figures": {
+   "f1": [
+    0.4193,
+    0.3985,
+    0.4392
+   ],
+   "f1 per labelled page": 0.4942,
+   "iou": [
+    0.3005,
+    0.2817,
+    0.3193
+   ],
+   "f1 by kind": {
+    "text only": [
+     0.364,
+     0.3443,
+     0.3833
+    ],
+    "table": [
+     0.5124,
+     0.4603,
+     0.5658
+    ],
+    "chart": [
+     0.6736,
+     0.6397,
+     0.7055
+    ],
+    "picture": [
+     0.7292,
+     0.6531,
+     0.7924
+    ]
+   },
+   "f1 on pages marked by two people": [
+    0.4788,
+    0.4376,
+    0.5195
+   ]
+  },
+  "best unit by BM25": {
+   "f1": [
+    0.3897,
+    0.3614,
+    0.4168
+   ],
+   "f1 per labelled page": 0.3351,
+   "iou": [
+    0.3176,
+    0.2908,
+    0.3434
+   ],
+   "f1 by kind": {
+    "text only": [
+     0.4545,
+     0.4203,
+     0.4881
+    ],
+    "table": [
+     0.228,
+     0.1874,
+     0.2718
+    ],
+    "chart": [
+     0.2018,
+     0.1649,
+     0.2426
+    ],
+    "picture": [
+     0.1558,
+     0.0953,
+     0.2261
+    ]
+   },
+   "f1 on pages marked by two people": [
+    0.3276,
+    0.281,
+    0.379
+   ]
+  },
+  "best unit by ColBERT": {
+   "f1": [
+    0.4577,
+    0.4306,
+    0.4851
+   ],
+   "f1 per labelled page": 0.4114,
+   "iou": [
+    0.3741,
+    0.3476,
+    0.4002
+   ],
+   "f1 by kind": {
+    "text only": [
+     0.5499,
+     0.5178,
+     0.5798
+    ],
+    "table": [
+     0.2585,
+     0.2125,
+     0.3081
+    ],
+    "chart": [
+     0.2795,
+     0.2405,
+     0.3164
+    ],
+    "picture": [
+     0.2412,
+     0.1645,
+     0.3167
+    ]
+   },
+   "f1 on pages marked by two people": [
+    0.3992,
+    0.3561,
+    0.4465
+   ]
+  },
+  "best unit by heat map": {
+   "f1": [
+    0.3546,
+    0.3291,
+    0.3795
+   ],
+   "f1 per labelled page": 0.354,
+   "iou": [
+    0.2858,
+    0.2626,
+    0.3097
+   ],
+   "f1 by kind": {
+    "text only": [
+     0.3531,
+     0.3219,
+     0.3844
+    ],
+    "table": [
+     0.2458,
+     0.1985,
+     0.2991
+    ],
+    "chart": [
+     0.4925,
+     0.4391,
+     0.5425
+    ],
+    "picture": [
+     0.5373,
+     0.4563,
+     0.6173
+    ]
+   },
+   "f1 on pages marked by two people": [
+    0.332,
+    0.2797,
+    0.3836
+   ]
+  },
+  "scorer without the question": {
+   "f1": [
+    0.4381,
+    0.4163,
+    0.4589
+   ],
+   "f1 per labelled page": 0.5125,
+   "iou": [
+    0.3207,
+    0.3006,
+    0.3399
+   ],
+   "f1 by kind": {
+    "text only": [
+     0.3873,
+     0.365,
+     0.4085
+    ],
+    "table": [
+     0.5206,
+     0.4693,
+     0.5711
+    ],
+    "chart": [
+     0.6906,
+     0.6599,
+     0.7212
+    ],
+    "picture": [
+     0.7281,
+     0.6518,
+     0.7946
+    ]
+   },
+   "f1 on pages marked by two people": [
+    0.5083,
+    0.4669,
+    0.5484
+   ]
+  },
+  "trained scorer": {
+   "f1": [
+    0.5566,
+    0.5339,
+    0.5802
+   ],
+   "f1 per labelled page": 0.5684,
+   "iou": [
+    0.4431,
+    0.4195,
+    0.4667
+   ],
+   "f1 by kind": {
+    "text only": [
+     0.5625,
+     0.5351,
+     0.5876
+    ],
+    "table": [
+     0.5129,
+     0.4633,
+     0.5611
+    ],
+    "chart": [
+     0.6687,
+     0.6217,
+     0.7107
+    ],
+    "picture": [
+     0.6954,
+     0.6071,
+     0.7684
+    ]
+   },
+   "f1 on pages marked by two people": [
+    0.5606,
+    0.5177,
+    0.5986
+   ]
+  }
+ },
+ "gain from the question": [
+  0.1185,
+  0.0989,
+  0.139
+ ],
+ "evidence kept": {
+  "reading order": {
+   "10% of the page": [
+    0.1747,
+    0.158,
+    0.1924
+   ],
+   "20% of the page": [
+    0.3562,
+    0.3313,
+    0.3813
+   ],
+   "30% of the page": [
+    0.5306,
+    0.5058,
+    0.5546
+   ]
+  },
+  "order of BM25": {
+   "10% of the page": [
+    0.4228,
+    0.3992,
+    0.4461
+   ],
+   "20% of the page": [
+    0.5837,
+    0.5618,
+    0.6046
+   ],
+   "30% of the page": [
+    0.6821,
+    0.6647,
+    0.6992
+   ]
+  },
+  "order of ColBERT": {
+   "10% of the page": [
+    0.416,
+    0.3923,
+    0.4396
+   ],
+   "20% of the page": [
+    0.5732,
+    0.5511,
+    0.5936
+   ],
+   "30% of the page": [
+    0.6698,
+    0.6524,
+    0.6869
+   ]
+  },
+  "order of heat map": {
+   "10% of the page": [
+    0.2981,
+    0.2766,
+    0.3206
+   ],
+   "20% of the page": [
+    0.4603,
+    0.4375,
+    0.4834
+   ],
+   "30% of the page": [
+    0.6031,
+    0.583,
+    0.6236
+   ]
+  },
+  "order of the trained scorer": {
+   "10% of the page": [
+    0.4392,
+    0.4156,
+    0.4631
+   ],
+   "20% of the page": [
+    0.6022,
+    0.5811,
+    0.6232
+   ],
+   "30% of the page": [
+    0.7008,
+    0.6845,
+    0.7179
+   ]
+  }
+ },
+ "code": {
+  "evidence_rag/__init__.py": "997726abaf0b09c60d3275c291a21729630c985bb5b14a39943cb96f15425aff",
+  "evidence_rag/bm25.py": "ffc1465885e1f63dfba1885d7002e89fb0921f03dd6ebf31292322ab6a26a385",
+  "evidence_rag/boxes.py": "24b24e718a4ca871e2f29a7d99f0343507132112747699d7fcda14460275b728",
+  "evidence_rag/build.py": "c0f933a5e259edcdbabb58e71884d65c2f13e7106616d532ade9684173507e04",
+  "evidence_rag/data.py": "99e84b5a339e2126dc1db60779a36dd81e9541b3222b1da56d6e237ae8594897",
+  "evidence_rag/dense.py": "a45437095e726fa90cb99a3acf32597c86f6addccae67bb67d5d70e67742544a",
+  "evidence_rag/evidence.py": "2f59102eb6344f9ca55c771e88e7892b22f770b1ddf1521b75fa5f6509476fe3",
+  "evidence_rag/late.py": "0c5c4d1a3ec2b38bf6925faec7c91c6720dba3fc63b923c2fa604907b94e6094",
+  "evidence_rag/layout.py": "cf07a3ab96a83c4afb85c7d54777c78b7a58dd77955201ff959e0d04d9b43fdf",
+  "evidence_rag/metrics.py": "7284980d3c1935dc411535f49b89f958ad5d60bf7729e631307ccc5217ae33ab",
+  "evidence_rag/pages.py": "a2b94b8ed8aa6a82fcb89984cb8c3cc43d8346906144ec3358671d66035979e3",
+  "evidence_rag/pdftext.py": "8f1748939a799d46d7f749da750d2c4e893998d0b24d0d79a02688bc690c3255",
+  "evidence_rag/regions.py": "c0253a0a5377903e7d4f43d725d07b4323b05f3d0e92e4164825a747572e0233",
+  "evidence_rag/settings.py": "2d068daf57723d09b99790ebff4e1a2d3e964797baa45d1a8e447210d334f09b",
+  "evidence_rag/signals.py": "76412828e5e99338598f3ae243795abf429ac0c67d4b9455cea61eb5fda05c0d",
+  "evidence_rag/translate.py": "03cdb6f6d6db0072161c48402f987ebc5b797d4a8289c6d52374de0b2c0afd92",
+  "evidence_rag/vision.py": "c8139c3e565664fd6600520e77480b4dba69b370fc2bf61ff1dc35121c9b6a70",
+  "experiments/__init__.py": "ae0095b342543286ec9b347600023ceff935cb494ad30b3e6fb1f2948017278e",
+  "experiments/boxes.py": "46ece01ff9c30c9f8199f0c18a70a66b9e8e3afee980fce34ccbbb0bdebe02e5",
+  "experiments/common.py": "7cda4ccade9e9ebe41aec63e691d40f790a0390bae4a1a099d25d7832aaa383f",
+  "experiments/hiding.py": "70274ef7b989421603da66e237041e25ece45cb0dc7a9ec96a2541e994324868",
+  "experiments/state.py": "5281c595bf827498f76ba1c103079da9d9cc4ccd7b4295edb6dca657f3375c91",
+  "experiments/translate.py": "8d79360ecfc9d932d7e0f283eb43f1ab34b5c59f3ae43469088dbd8d3912f5ca"
+ }
+}

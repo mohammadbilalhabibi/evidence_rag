@@ -1,0 +1,24 @@
+{
+ "how": "After the final test a language model read 32 failed English questions about the manuals twice, with the marked places, the labels and the text of all manuals. It did not know who wrote a question. No person has checked it. Counted is what both readings say.",
+ "same main reason in both readings": 29,
+ "people": {
+  "read": 12,
+  "broad or unclear": 0,
+  "a page without a label answers it as well": 5,
+  "right page, but the mark is too large or beside it": 6,
+  "a better place was labelled": 3,
+  "right place, needless not found": 1,
+  "so many places fit that the result is mostly chance": 0,
+  "the labelled place does not answer it either": 1
+ },
+ "a language model": {
+  "read": 20,
+  "broad or unclear": 9,
+  "a page without a label answers it as well": 11,
+  "right page, but the mark is too large or beside it": 2,
+  "a better place was labelled": 6,
+  "right place, needless not found": 2,
+  "so many places fit that the result is mostly chance": 5,
+  "the labelled place does not answer it either": 2
+ }
+}
