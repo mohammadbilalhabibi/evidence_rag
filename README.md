@@ -13,9 +13,7 @@ place. Orange: marked by the program. Blue, dashed: marked by people. Pages from
 public release; distribution is unlimited.</sub>
 
 At the very end I asked 283 English questions about 27 aircraft manuals, once. Of every 100,
-**<!-- N:industrial_final/languages/en/methods/judge/ends/complete/right place -->32<!-- /N --> ended at the right place,
-<!-- N:industrial_final/languages/en/methods/judge/ends/complete/wrong place -->38<!-- /N --> at a wrong place and
-<!-- N:industrial_final/languages/en/methods/judge/ends/complete/not found -->30<!-- /N --> with "not found"**. Of 100 answers <!-- N:industrial_final/languages/en/methods/judge/ends/complete/right among the answers|interval -->46 (39 to 53)<!-- /N --> pointed to the
+**<!-- N:industrial_final/languages/en/methods/judge/ends/complete/right place -->32<!-- /N --> ended at the right place, <!-- N:industrial_final/languages/en/methods/judge/ends/complete/wrong place -->38<!-- /N --> at a wrong place and <!-- N:industrial_final/languages/en/methods/judge/ends/complete/not found -->30<!-- /N --> with "not found"**. Of 100 answers <!-- N:industrial_final/languages/en/methods/judge/ends/complete/right among the answers|interval -->46 (39 to 53)<!-- /N --> pointed to the
 right place. Two warnings belong to this result:
 
 - More English answers point to a wrong place (<!-- N:industrial_final/languages/en/methods/judge/ends/complete/wrong place -->38<!-- /N -->) than to the right one (<!-- N:industrial_final/languages/en/methods/judge/ends/complete/right place -->32<!-- /N -->).
@@ -39,8 +37,7 @@ I wanted to know three things:
 
 - **Does a small system know *where* the answer is, and does it notice when there is none?** For about a third of the English questions
   it finds the right place. It notices quite well when the whole topic is missing, and badly when only the proof is missing.
-- **What does looking at the picture of a page add over reading its text?** On the manuals nothing that I could measure:
-  <!-- N:industrial_compare/right places/both/difference|points -->+1.1 (-1.2 to +3.5)<!-- /N --> right places of 100.
+- **What does looking at the picture of a page add over reading its text?** On the manuals nothing that I could measure: <!-- N:industrial_compare/right places/both/difference|points -->+1.1 (-1.2 to +3.5)<!-- /N --> right places of 100.
 - **What does a German question about an English manual cost, and what repairs it?** Without a translation the search nearly breaks
   down. With a small translation model in front, German questions reach <!-- N:industrial_final/languages/de_en/methods/judge/ends/complete/right place -->24<!-- /N --> right places of 100, English ones <!-- N:industrial_final/languages/en/methods/judge/ends/complete/right place -->32<!-- /N -->.
 
@@ -48,11 +45,7 @@ I wanted to know three things:
 
 The documents, questions and labels are from [ViDoRe v3](https://huggingface.co/blog/QuentinJG/introducing-vidore-v3)
 (licences: see the end of this page). People marked the relevant pages and drew the boxes; before that, a model had sorted out pages that were clearly
-not relevant. People also wrote about half of the questions, a language model wrote the others (EU reports:
-<!-- N:hr_outcomes/questions by author/people/questions|int -->167<!-- /N --> and
-<!-- N:hr_outcomes/questions by author/a language model/questions|int -->151<!-- /N -->, aircraft manuals:
-<!-- N:industrial_final/questions by author/people/questions|int -->177<!-- /N --> and
-<!-- N:industrial_final/questions by author/a language model/questions|int -->106<!-- /N -->).
+not relevant. People also wrote about half of the questions, a language model wrote the others (EU reports: <!-- N:hr_outcomes/questions by author/people/questions|int -->167<!-- /N --> and <!-- N:hr_outcomes/questions by author/a language model/questions|int -->151<!-- /N -->, aircraft manuals: <!-- N:industrial_final/questions by author/people/questions|int -->177<!-- /N --> and <!-- N:industrial_final/questions by author/a language model/questions|int -->106<!-- /N -->).
 
 I tuned everything on 14 EU reports (1,110 pages, 318 questions). Then I wrote down the state of the code and ran the
 questions about the 27 aircraft manuals (5,244 pages, 283 questions) once.
@@ -81,8 +74,7 @@ answers only above a fixed limit (see "How it works").
 ### How do 100 questions end?
 
 "Right place" means: the first page is one that people marked for this question, *and* the box fits a human box. "Fits"
-means an area F1 of at least 0.35: F1 compares two areas, 0 is no overlap and 1 is the same area. Of the pairs of people who marked the same page (the first two, if there were three),
-<!-- N:hr_final_boxes/two people/share of pairs with F1 of at least 0.35 -->81<!-- /N --> % reach this value with each other on the EU reports and <!-- N:industrial_final_boxes/two people/share of pairs with F1 of at least 0.35 -->76<!-- /N --> % on the manuals. If two people marked a page, the better match counts.
+means an area F1 of at least 0.35: F1 compares two areas, 0 is no overlap and 1 is the same area. Of the pairs of people who marked the same page (the first two, if there were three), <!-- N:hr_final_boxes/two people/share of pairs with F1 of at least 0.35 -->81<!-- /N --> % reach this value with each other on the EU reports and <!-- N:industrial_final_boxes/two people/share of pairs with F1 of at least 0.35 -->76<!-- /N --> % on the manuals. If two people marked a page, the better match counts.
 "Right place" speaks about the page and the box, not about the short answer that the program writes below it. That answer can still be wrong
 (see "Short answers").
 
@@ -124,8 +116,7 @@ the aircraft manuals test it.
 - **If only the proof is missing, the program is fooled far too often:** <!-- N:industrial_final/languages/en/methods/judge/ends/proof missing/wrong place|interval -->50 (45 to 56)<!-- /N --> of 100 English questions got an answer. The likely
   reason: the rest of the document still talks about the topic, so its best page looks good. A part of these answers may even be right,
   because people did not mark every page.
-- **Questions that people wrote work much better** than questions that a language model wrote. English questions: <!-- N:details/by author/industrial/steps/en/people/right place|interval -->42 (35 to 50)<!-- /N --> against
-  <!-- N:details/by author/industrial/steps/en/a language model/right place|interval -->14 (8 to 21)<!-- /N --> right places of 100 on the manuals. See the next section.
+- **Questions that people wrote work much better** than questions that a language model wrote. English questions: <!-- N:details/by author/industrial/steps/en/people/right place|interval -->42 (35 to 50)<!-- /N --> against <!-- N:details/by author/industrial/steps/en/a language model/right place|interval -->14 (8 to 21)<!-- /N --> right places of 100 on the manuals. See the next section.
 
 ![What refusing more brings](docs/refusing.png)
 
@@ -165,10 +156,8 @@ pieces of the question. The bullets speak about English questions if they do not
 - **The joined rank of the search is a strong simple rival.** I added this row after the final test. A page that all three methods put at the top gets the
   best score, whatever the documents are. This is probably why its limit carries over as well: <!-- N:details/joined rank alone/hr/en/ends/complete/not found -->62<!-- /N --> % "not found" on the EU reports, <!-- N:details/joined rank alone/industrial/en/ends/complete/not found -->58<!-- /N --> % on the manuals. It gives fewer answers
   than the judge. If the judge may give only as many, no clear difference can be seen on the manuals: of 100 answers the judge has <!-- N:details/joined rank alone/industrial/en/same number of answers/judge minus joined rank|points -->+6.8 (-0.1 to +13.4)<!-- /N --> more right ones
-  in English, <!-- N:details/joined rank alone/industrial/de_en/same number of answers/judge minus joined rank|points -->+0.0 (-9.9 to +10.1)<!-- /N --> in German. The judge is better at noticing that the topic is missing (AUROC <!-- N:details/joined rank alone/industrial/en/AUROC, judge minus joined rank/topic missing|signed -->+0.07 (+0.05 to +0.10)<!-- /N --> in English,
-  <!-- N:details/joined rank alone/industrial/de_en/AUROC, judge minus joined rank/topic missing|signed -->+0.06 (+0.04 to +0.08)<!-- /N --> in German). If only the proof is missing it gains little: <!-- N:details/joined rank alone/industrial/en/AUROC, judge minus joined rank/proof missing|signed -->+0.01 (-0.01 to +0.03)<!-- /N --> and <!-- N:details/joined rank alone/industrial/de_en/AUROC, judge minus joined rank/proof missing|signed -->+0.02 (+0.00 to +0.04)<!-- /N -->.
-- **The judge may also choose another of the ten best pages.** If nothing is refused, this brings <!-- N:industrial_final/languages/en/methods/judge/trade-off/0/right among the answers -->37<!-- /N --> right places of 100 instead of <!-- N:industrial_final/languages/en/methods/BM25, best score per question length/trade-off/0/right among the answers -->34<!-- /N --> on the manuals:
-  <!-- N:details/joined rank alone/industrial/en/nothing refused, judge minus order of the search|points -->+2.8 (+0.0 to +6.0)<!-- /N --> in English, <!-- N:details/joined rank alone/industrial/both languages/nothing refused, judge minus order of the search|points -->+3.2 (+0.7 to +5.8)<!-- /N --> in both languages together.
+  in English, <!-- N:details/joined rank alone/industrial/de_en/same number of answers/judge minus joined rank|points -->+0.0 (-9.9 to +10.1)<!-- /N --> in German. The judge is better at noticing that the topic is missing (AUROC <!-- N:details/joined rank alone/industrial/en/AUROC, judge minus joined rank/topic missing|signed -->+0.07 (+0.05 to +0.10)<!-- /N --> in English, <!-- N:details/joined rank alone/industrial/de_en/AUROC, judge minus joined rank/topic missing|signed -->+0.06 (+0.04 to +0.08)<!-- /N --> in German). If only the proof is missing it gains little: <!-- N:details/joined rank alone/industrial/en/AUROC, judge minus joined rank/proof missing|signed -->+0.01 (-0.01 to +0.03)<!-- /N --> and <!-- N:details/joined rank alone/industrial/de_en/AUROC, judge minus joined rank/proof missing|signed -->+0.02 (+0.00 to +0.04)<!-- /N -->.
+- **The judge may also choose another of the ten best pages.** If nothing is refused, this brings <!-- N:industrial_final/languages/en/methods/judge/trade-off/0/right among the answers -->37<!-- /N --> right places of 100 instead of <!-- N:industrial_final/languages/en/methods/BM25, best score per question length/trade-off/0/right among the answers -->34<!-- /N --> on the manuals: <!-- N:details/joined rank alone/industrial/en/nothing refused, judge minus order of the search|points -->+2.8 (+0.0 to +6.0)<!-- /N --> in English, <!-- N:details/joined rank alone/industrial/both languages/nothing refused, judge minus order of the search|points -->+3.2 (+0.7 to +5.8)<!-- /N --> in both languages together.
 - **With only the proof missing, no method is good.** The judge is the best one, just ahead of the joined rank, but <!-- N:industrial_final/languages/en/methods/judge/AUROC/proof missing|decimal -->0.66<!-- /N --> is closer to guessing (0.5) than to
   perfect (1).
 - **On new documents the confidence is too high.** For its answers about the manuals the judge promises <!-- N:details/confidence of the given answers/industrial/en/promised -->60<!-- /N --> % on average, but <!-- N:details/confidence of the given answers/industrial/en/right -->46<!-- /N --> % are right.
@@ -190,12 +179,10 @@ NDCG@10 says how good the order of the first ten pages is: 100 is perfect, and a
 | **text and picture together** (1,024 pixels) | 51 | 20 | 43 | 57 | 17 | 53 |
 <!-- END -->
 
-- **A German question breaks the word search, and a small translation model repairs most of it.** With the three text methods together, translated questions reach
-  <!-- N:industrial_retrieval/systems/text (3 methods)/de_en/ndcg10 -->43<!-- /N --> on the manuals, English ones <!-- N:industrial_retrieval/systems/text (3 methods)/en/ndcg10 -->50<!-- /N -->, a difference of <!-- N:industrial_retrieval/differences/text (3 methods) (de_en) minus text (3 methods) (en)|points -->-7.7 (-10.1 to -5.4)<!-- /N -->. On the EU reports the
+- **A German question breaks the word search, and a small translation model repairs most of it.** With the three text methods together, translated questions reach <!-- N:industrial_retrieval/systems/text (3 methods)/de_en/ndcg10 -->43<!-- /N --> on the manuals, English ones <!-- N:industrial_retrieval/systems/text (3 methods)/en/ndcg10 -->50<!-- /N -->, a difference of <!-- N:industrial_retrieval/differences/text (3 methods) (de_en) minus text (3 methods) (en)|points -->-7.7 (-10.1 to -5.4)<!-- /N -->. On the EU reports the
   loss is smaller: <!-- N:hr_retrieval/differences/text (3 methods) (de_en) minus text (3 methods) (en)|points -->-4.0 (-5.7 to -2.2)<!-- /N -->. Even e5-small, which reads German itself, gets better with the
   translation: <!-- N:industrial_retrieval/differences/e5-small (de_en) minus e5-small (de)|points -->+15.4 (+12.2 to +18.9)<!-- /N --> on the manuals.
-- **Joining three methods helped on the EU reports, but not on the manuals.** Against ColBERT alone it brought
-  <!-- N:hr_retrieval/differences/text (3 methods) (en) minus ColBERT (en)|points -->+2.2 (+0.3 to +4.1)<!-- /N --> there and <!-- N:industrial_retrieval/differences/text (3 methods) (en) minus ColBERT (en)|points -->-1.2 (-3.0 to +0.6)<!-- /N --> here.
+- **Joining three methods helped on the EU reports, but not on the manuals.** Against ColBERT alone it brought <!-- N:hr_retrieval/differences/text (3 methods) (en) minus ColBERT (en)|points -->+2.2 (+0.3 to +4.1)<!-- /N --> there and <!-- N:industrial_retrieval/differences/text (3 methods) (en) minus ColBERT (en)|points -->-1.2 (-3.0 to +0.6)<!-- /N --> here.
 - The share of marked pages among the first five and ten and the values for each kind of evidence are in `results/*_retrieval.json`.
 - **Is my measuring right?** I repeated three published values for the English EU questions, with the page text of the data set:
   BM25 <!-- N:hr_retrieval/systems/BM25, given text/en/ndcg10|one -->49.6<!-- /N --> (published 49.6), ColBERT <!-- N:hr_retrieval/systems/ColBERT, given text, 512 word pieces/en/ndcg10|one -->53.1<!-- /N --> (52.7), and the image model with 2,048 pixels <!-- N:hr_retrieval/systems/page image, 2048 pixels/en/ndcg10|one -->49.3<!-- /N --> (47.0). The first
@@ -264,9 +251,7 @@ there only the first two in the data are compared with each other, and my marker
 
 - **My marker is clearly better than the simple methods and clearly worse than a person.** The question matters: without it the same
   marker loses <!-- N:industrial_final_boxes/gain from the question|plain -->0.12 (0.10 to 0.14)<!-- /N --> on the manuals.
-- **It helps with text, not with tables and pictures.** On pages of the manuals whose proof is only text it reaches
-  <!-- N:industrial_final_boxes/methods/trained scorer/f1 by kind/text only|decimal -->0.50<!-- /N -->, and marking all text and figures of the page <!-- N:industrial_final_boxes/methods/all text and figures/f1 by kind/text only|decimal -->0.37<!-- /N -->. On pages with a table as proof it is <!-- N:industrial_final_boxes/methods/trained scorer/f1 by kind/table|decimal -->0.54<!-- /N --> and <!-- N:industrial_final_boxes/methods/all text and figures/f1 by kind/table|decimal -->0.54<!-- /N -->, with a picture
-  <!-- N:industrial_final_boxes/methods/trained scorer/f1 by kind/picture|decimal -->0.65<!-- /N --> and <!-- N:industrial_final_boxes/methods/all text and figures/f1 by kind/picture|decimal -->0.64<!-- /N -->: there my marker is not better than marking everything.
+- **It helps with text, not with tables and pictures.** On pages of the manuals whose proof is only text it reaches <!-- N:industrial_final_boxes/methods/trained scorer/f1 by kind/text only|decimal -->0.50<!-- /N -->, and marking all text and figures of the page <!-- N:industrial_final_boxes/methods/all text and figures/f1 by kind/text only|decimal -->0.37<!-- /N -->. On pages with a table as proof it is <!-- N:industrial_final_boxes/methods/trained scorer/f1 by kind/table|decimal -->0.54<!-- /N --> and <!-- N:industrial_final_boxes/methods/all text and figures/f1 by kind/table|decimal -->0.54<!-- /N -->, with a picture <!-- N:industrial_final_boxes/methods/trained scorer/f1 by kind/picture|decimal -->0.65<!-- /N --> and <!-- N:industrial_final_boxes/methods/all text and figures/f1 by kind/picture|decimal -->0.64<!-- /N -->: there my marker is not better than marking everything.
 
 ### Short answers
 
@@ -346,8 +331,7 @@ accepted: the two columns are not fully comparable.
 | memory that the programs asked for, GB | 2.5 | 4.1 |
 <!-- END -->
 
-Measured on my laptop (4 cores, 8 GB of memory, no use of the graphics unit) with 40 questions, half of them German. Other programs used
-<!-- N:speed/industrial/load of other programs, %/during|seconds -->9.1<!-- /N --> and <!-- N:speed/hr/load of other programs, %/during|seconds -->7.0<!-- /N --> % of the processor in this time.
+Measured on my laptop (4 cores, 8 GB of memory, no use of the graphics unit) with 40 questions, half of them German. Other programs used <!-- N:speed/industrial/load of other programs, %/during|seconds -->9.1<!-- /N --> and <!-- N:speed/hr/load of other programs, %/during|seconds -->7.0<!-- /N --> % of the processor in this time.
 
 - **The page is there after <!-- N:speed/hr/steps/page and marks, together/median|seconds -->0.7<!-- /N --> seconds on the EU reports and <!-- N:speed/industrial/steps/page and marks, together/median|seconds -->1.8<!-- /N --> on the manuals** (middle question). The search takes most of the time on the manuals and grows with the number of pages. A German
   question needs 0.7 to 1.3 seconds more, for the translation.
@@ -381,9 +365,7 @@ flowchart LR
 4. **"Not found".** A logistic regression turns <!-- N:hr_final/signals|int -->23<!-- /N --> signals of each of the ten best pages into a chance that the place is
    right: scores, the distance to the other pages, matching words, how well a single paragraph fits. The limit follows one
    rule that I fixed on the EU reports: if the topic is missing, at most one in five questions may get an answer, English
-   and German questions counted together. On the EU reports it is
-   <!-- N:hr_final/both languages together/wrongly answered, topic missing|interval -->20 (16 to 24)<!-- /N --> %, on the aircraft manuals
-   <!-- N:industrial_final/both languages together/wrongly answered, topic missing|interval -->20 (16 to 25)<!-- /N --> %.
+   and German questions counted together. On the EU reports it is <!-- N:hr_final/both languages together/wrongly answered, topic missing|interval -->20 (16 to 24)<!-- /N --> %, on the aircraft manuals <!-- N:industrial_final/both languages together/wrongly answered, topic missing|interval -->20 (16 to 25)<!-- /N --> %.
 5. **Answering.** A small language model (0.8 billion weights) may only read the marked places (the first 900 letters of up to
    four of them; for rows of a table also its title and first row), and it has to answer: the judge before it says "not found" more reliably. A sentence is shown only if it names its source, its numbers are found in this source and
    no known unit speaks against them, and a second small network agrees that the source supports it. Otherwise you see the marked text without an answer.
@@ -440,16 +422,14 @@ The tests need no models and no documents: `pip install -r requirements-dev.txt`
   as wrong here. The same is true for "only the proof is missing"; how often it happens there, on the EU reports, is part of the open
   check above.
 - **The German questions are translations.** A machine translated them from English, so translating them back is easier than
-  translating a real question. I tried 40 EU questions in everyday German: <!-- N:hr_everyday/ndcg10/everyday German, translated: three methods -->45<!-- /N --> against <!-- N:hr_everyday/ndcg10/German of the data set, translated: three methods -->52<!-- /N --> (NDCG@10 x 100, difference
-  <!-- N:hr_everyday/everyday minus data set, translated, three methods|points -->-6.7 (-16.9 to +2.8)<!-- /N -->). That is a hint, not a proof, and no person has reviewed the wording yet.
+  translating a real question. I tried 40 EU questions in everyday German: <!-- N:hr_everyday/ndcg10/everyday German, translated: three methods -->45<!-- /N --> against <!-- N:hr_everyday/ndcg10/German of the data set, translated: three methods -->52<!-- /N --> (NDCG@10 x 100, difference <!-- N:hr_everyday/everyday minus data set, translated, three methods|points -->-6.7 (-16.9 to +2.8)<!-- /N -->). That is a hint, not a proof, and no person has reviewed the wording yet.
 - **Two collections are not the world.** Both have clean PDFs with a text layer. Scanned pages, handwriting and other
   languages are not tested. Tables that are turned by 90 degrees are cut in the wrong direction, and on pages in landscape format the
   text in the margin can join two rows of a table.
 - **No comparison with large models.** The paper of the data set reports lower box values for large models, but they had to find
   the right pages themselves and answered in a different format. The numbers must not be compared.
 - **The automatic checks do not prove that an answer is right.** They only compare it with the marked text, and the network
-  that judges the support makes mistakes: with the right source in front of it, it rejected
-  <!-- N:hr_support/support model agrees, right source|rest -->43 (36 to 50)<!-- /N --> % of the sentences.
+  that judges the support makes mistakes: with the right source in front of it, it rejected <!-- N:hr_support/support model agrees, right source|rest -->43 (36 to 50)<!-- /N --> % of the sentences.
 - **The number check has gaps.** It reads 3/8 as two numbers and knows only common units. Of the number words it knows only two to twelve and the tens: "fifteen
   minutes" passes this check even if the source says 90. It also accepts a part name that is only the beginning of a longer one (AN6 in AN62).
 - **The small language model sometimes invents something.** In a live try it wrote "every 500 flight hours", in English and in German. This number comes
