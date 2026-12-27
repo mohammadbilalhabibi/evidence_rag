@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Where does it say that?</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='5' y='2' width='22' height='28' rx='3' fill='%23fff' stroke='%2323303b' stroke-width='2'/><rect x='9' y='13' width='14' height='7' rx='1.5' fill='%23f2b63c'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1>Where does it say that?</h1>
+      <p>Finds the place that proves an answer in technical documents, and tries to say when there is none.</p>
+    </div>
+    <div class="libraries" id="libraries" role="group" aria-label="Documents"></div>
+  </header>
+
+  <main>
+    <section class="talk" aria-label="Question and answer">
+      <form id="form">
+        <label for="question">Your question, in English or German</label>
+        <div class="row">
+          <input id="question" name="question" autocomplete="off" maxlength="400"
+                 placeholder="What should be proven?">
+          <button type="submit" id="go">Find the place</button>
+        </div>
+      </form>
+      <p class="small" id="notice" hidden></p>
+      <div class="chips" id="chips" aria-label="Example questions"></div>
+      <div id="result" aria-live="polite"></div>
+    </section>
+
+    <section class="paper" aria-label="Page">
+      <div class="tabs" id="tabs" role="group" aria-label="Pages"></div>
+      <figure id="figure" hidden>
+        <div class="sheet" id="sheet"></div>
+        <figcaption id="caption"></figcaption>
+      </figure>
+      <div class="empty" id="empty">
+        <svg viewBox="0 0 120 150" aria-hidden="true">
+          <rect x="6" y="4" width="108" height="142" rx="8"/>
+          <path d="M24 30h54M24 44h72M24 58h66M24 112h72M24 126h44"/>
+          <rect class="mark" x="20" y="72" width="80" height="28" rx="4"/>
+        </svg>
+        <p id="why">The page with the marked place appears here.</p>
+      </div>
+    </section>
+  </main>
+  <!-- PREPARED EXAMPLES -->
+  <script src="app.js"></script>
+</body>
+</html>
