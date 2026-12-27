@@ -1,0 +1,11 @@
+# data, model files and indexes are downloaded or computed again (see the README)
+/data/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+*.part
+kernel.errors.txt
+.env

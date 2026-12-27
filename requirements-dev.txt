@@ -1,0 +1,16 @@
+# Enough for the tests and the checks: no models, no downloads
+numpy==2.4.6
+scipy==1.18.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+pypdfium2==5.16.0
+pyarrow==27.0.0
+pillow==12.2.0
+PyStemmer==3.2.1
+fastapi==0.163.1
+httpx==0.28.1
+bm25s==0.3.17
+matplotlib==3.11.0
+psutil==7.2.2
+pytest==9.2.0
+ruff==0.17.5

@@ -1,0 +1,10 @@
+# Everything to run the assistant and the experiments. Python 3.12 or newer.
+# PyTorch without CUDA is enough: add  --extra-index-url https://download.pytorch.org/whl/cpu
+-r requirements-dev.txt
+torch==2.15.0
+transformers==5.23.0
+tokenizers==0.23.1
+sentencepiece==0.2.1
+safetensors==0.8.0
+openvino==2026.5.1
+uvicorn==0.54.0
